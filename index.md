@@ -330,7 +330,7 @@ last_modified_at: 2026-09-30
   <div class="jny-frame">
   <div class="jny-wrap">
     <table class="jny-table">
-      <thead><tr><th></th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th class="jny-now">2026</th></tr></thead>
+      <thead><tr><th></th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th class="jny-now">2026</th><th>2027</th></tr></thead>
       <tbody>
         <tr data-cat="edu">
           <td class="jny-cat" style="color:#8b5cf6"><span class="jny-cat-dot" style="background:#8b5cf6"></span>Education</td>
@@ -338,6 +338,7 @@ last_modified_at: 2026-09-30
           <td></td>
           <td><span class="jny-tipwrap"><span class="jny-chip c-edu">M.A. Dual Degree<small>NEU + Silesia</small></span><span class="jny-tip"><strong>M.A. Interpreting</strong> (Northeastern U., China)<br><strong>M.A. Philology</strong> (U. of Silesia, Poland)<br>Erasmus+ Double-Degree Program</span></span></td>
           <td><span class="jny-tipwrap"><span class="jny-chip highlight c-edu" style="border:2px solid #a78bfa;color:#5b21b6">Ph.D. Purdue<small style="color:#7c3aed">Learning Design &amp; Tech</small></span><span class="jny-tip"><strong>Doctor of Philosophy</strong><br>Learning Design and Technology<br>Advisor: Dr. Victoria Lowell</span></span></td>
+          <td></td>
           <td></td>
         </tr>
         <tr data-cat="pub">
@@ -347,6 +348,7 @@ last_modified_at: 2026-09-30
           <td></td>
           <td><span class="jny-tipwrap"><a href="/publication/2025-two-years-innovation" class="jny-chip c-pub">CAEAI<span class="jny-tag" style="background:#dcfce7;color:#16a34a">Q1</span><small>IF = 23.4</small></a><span class="jny-tip"><strong>Li, Tan, Wang &amp; Lowell (2025)</strong><br>Systematic review of empirical GenAI research<br>Computers &amp; Education: AI, 9, 100445</span></span> <span class="jny-tipwrap"><span class="jny-chip c-pub">MJSS<small>Tan &amp; Gao</small></span><span class="jny-tip"><strong>Tan &amp; Gao (2025)</strong><br>Human vs. machine interpreting<br>Mediterranean J. of Social Sciences, 16(3)</span></span></td>
           <td><span class="jny-tipwrap"><a href="/publication/2026-doubao-genai-efl" class="jny-chip c-pub">Doubao<span class="jny-tag" style="background:#dbeafe;color:#2563eb">Q2</span><small>Wang &amp; Tan</small></a><span class="jny-tip"><strong>Wang &amp; Tan (2026)</strong><br>GenAI scaffold in EFL writing<br>Psicologia Educativa, 14, 19-33</span></span> <span class="jny-tipwrap"><a href="/publication/answer-bot-to-tutor" class="jny-chip c-pub">PeteChat<span class="jny-tag" style="background:#ede9fe;color:#7c3aed">In Press</span><small>Springer</small></a><span class="jny-tip"><strong>Li, Tan, Zakharov, Qiu &amp; Acton (in press)</strong><br>From answer bot to course tutor: guardrailed AI assistant<br>Invited book chapter, Springer</span></span></td>
+          <td><span class="jny-tipwrap"><a href="/publication/2027-less-convenience-more-agency" class="jny-chip c-pub">System<span class="jny-tag" style="background:#dcfce7;color:#16a34a">Q1</span><small>IF = 8.0</small></a><span class="jny-tip"><strong>Fei, Xia, Yang, Huang, Tan &amp; Sun (2027)</strong><br>Productive friction in GenAI-assisted writing<br>System, 145</span></span></td>
         </tr>
         <tr data-cat="work">
           <td class="jny-cat" style="color:#14b8a6"><span class="jny-cat-dot" style="background:#14b8a6"></span>Experience</td>
@@ -354,6 +356,7 @@ last_modified_at: 2026-09-30
           <td><span class="jny-tipwrap"><span class="jny-chip c-work">U. of Silesia<small>Lecturer · 200+</small></span><span class="jny-tip"><strong>Lecturer</strong>, Institute of Linguistics<br>Spoken Chinese &amp; Academic Writing<br>200+ international students · 2023–2024</span></span></td>
           <td><span class="jny-tipwrap"><a href="/service/" class="jny-chip c-work">RA + PALDT + GSEC<small>Purdue University</small></a><span class="jny-tip"><strong>Research Assistant</strong>, Purdue Library &amp; SIS · Sep 2025–May 2026<br><strong>PALDT</strong> Marketing &amp; Design Officer<br><strong>GSEC</strong> Committee Member; AGSERS Co-Chair 2026&ndash;27</span></span></td>
           <td><span class="jny-tipwrap"><span class="jny-chip c-work">Guest Lecturer<small>EDCI 612</small></span><span class="jny-tip"><strong>Guest Lecturer</strong>, EDCI 612<br>AI and Multilingual Learners<br>Co-presented with Dr. Lowell &amp; Belle Li</span></span> <span class="jny-tipwrap"><span class="jny-chip c-work">MMARI<small>Meta-Analysis Institute</small></span><span class="jny-tip"><strong>Modern Meta-Analysis Research Institute</strong><br>NSF-funded training in meta-analysis (R/RStudio) &amp; Open Science<br>Chicago, IL · Jul 2026</span></span> <span class="jny-tipwrap"><a href="/teaching/" class="jny-chip c-work">Honors College GTA<small>HONR 19901</small></a><span class="jny-tip"><strong>Graduate Teaching Assistant</strong>, John Martinson Honors College<br>HONR 19901 Honors First Year Experience I<br>Purdue University · Aug 2026–present</span></span></td>
+          <td></td>
         </tr>
         <tr data-cat="talk">
           <td class="jny-cat" style="color:#f59e0b"><span class="jny-cat-dot" style="background:#f59e0b"></span>Talks</td>
@@ -361,6 +364,7 @@ last_modified_at: 2026-09-30
           <td><span class="jny-tipwrap"><a href="/publication/2024-call-context" class="jny-chip c-talk">CALL Tokyo<small>Interpreting</small></a><span class="jny-tip"><strong>XXIInd Int'l CALL Conference</strong><br>Human vs. machine interpreting<br>Tokyo, Japan · Sep 2024</span></span> <span class="jny-tipwrap"><span class="jny-chip c-talk">SCT + IPC<small>2 conferences</small></span><span class="jny-tip"><strong>3rd SCT Conference</strong>, Guangdong<br><strong>10th IPC Conference</strong>, Pisa<br>May–Jun 2024</span></span></td>
           <td><span class="jny-tipwrap"><a href="/publication/2025-aect-authenticity" class="jny-chip c-talk">AECT + P-12<small>Las Vegas + Purdue</small></a><span class="jny-tip"><strong>AECT Convention</strong>, Las Vegas<br><strong>Purdue AI in P-12</strong> Conference<br>Oct–Nov 2025</span></span></td>
           <td><span class="jny-tipwrap"><a href="/publication/2026-clawdbot-unboxed" class="jny-chip c-talk">Clawdbot<small>AI Lunch &amp; Learn</small></a><span class="jny-tip"><strong>Clawdbot Unboxed</strong><br>AI Lunch &amp; Learn Series<br>Purdue CoE · Feb 2026</span></span> <span class="jny-tipwrap"><span class="jny-chip c-talk">AECT + P-12<small>Chicago + Purdue</small></span><span class="jny-tip"><strong>AECT 2026 Convention</strong>, Chicago<br>IDLE pragmatics &amp; PeteChat design case<br><strong>Purdue AI in P-12</strong> Conference<br>IDLE systematic review (214 studies)<br>Nov 2026</span></span></td>
+          <td></td>
         </tr>
         <tr data-cat="award">
           <td class="jny-cat" style="color:#ec4899"><span class="jny-cat-dot" style="background:#ec4899"></span>Awards</td>
@@ -368,6 +372,7 @@ last_modified_at: 2026-09-30
           <td><span class="jny-tipwrap"><span class="jny-chip c-award">Fellowship + Erasmus+<small>$2K + $5K</small></span><span class="jny-tip"><strong>National Academic Fellowship</strong> $2K<br>Northeastern University<br><strong>Erasmus+ Fund</strong> $5K · U. of Silesia</span></span></td>
           <td><span class="jny-tipwrap"><span class="jny-chip c-award">LDT Travel<small>$250</small></span><span class="jny-tip"><strong>LDT Travel Support Program</strong><br>Curriculum &amp; Instruction<br>Purdue University</span></span> <span class="jny-tipwrap"><span class="jny-chip c-award">Data Stewardship<span class="jny-tag" style="background:#fce7f3;color:#db2777">Finalist</span><small>Purdue Libraries</small></span><span class="jny-tip"><strong>Data Stewardship Award — Finalist</strong><br>Purdue Libraries (NSF-funded)<br>For PeteChat · AY 2025</span></span></td>
           <td><span class="jny-tipwrap"><span class="jny-chip c-award">Summer Research Grant<small>GRA + tuition</small></span><span class="jny-tip"><strong>Summer Research Grant</strong> (2026)<br>Dept. of Curriculum &amp; Instruction, Purdue<br>.50 FTE GRA + tuition remission · College of Education</span></span> <span class="jny-tipwrap"><span class="jny-chip c-award">WDEA Top 10 AIED<small>Best Practices</small></span><span class="jny-tip"><strong>Top 10 Best Practices in AIED</strong> (2026)<br>World Digital Education Alliance<br>For PeteChat: guardrailed AI assistant</span></span> <span class="jny-tipwrap"><a href="/service/" class="jny-chip c-award">ShahLab.AI Seed Grant<small>Phase 1 · $2,000</small></a><span class="jny-tip"><strong>AI for Social Good Seed Grant Funding Competition</strong><br>ShahLab.AI, Purdue University &middot; for PeteChat<br>Phase 1 award $2,000 &middot; advanced to Phase 2 (certificate, Oct 2026)</span></span> <span class="jny-tipwrap"><span class="jny-chip c-award">AECT Travel<small>$1,065</small></span><span class="jny-tip"><strong>AECT 2026 Conference Travel Awards</strong> $1,065<br>College of Education Dean&rsquo;s Office $500 &middot; Curriculum &amp; Instruction $365 &middot; LDT Program $200<br>Purdue University &middot; Sep 2026</span></span></td>
+          <td></td>
         </tr>
       </tbody>
     </table>

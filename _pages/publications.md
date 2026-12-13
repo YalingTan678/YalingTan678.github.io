@@ -267,6 +267,7 @@ author_profile: true
     };
     var P=[
       {id:'genai',l:'GenAI Review · CAEAI (Q1) ’25',s:'lang',t:'publication',v:'Computers & Education: AI',y:2025,st:'Published',lk:'/publication/2025-two-years-innovation',d:'Systematic review of empirical GenAI research in language learning and teaching (2023–2024).'},
+      {id:'friction',l:'Productive Friction · System (Q1) ’27',s:'lang',t:'publication',v:'System',y:2027,st:'Published',lk:'/publication/2027-less-convenience-more-agency',d:'A randomised trial of productive friction in GenAI-assisted writing.'},
       {id:'doubao',l:'Doubao · PE (Q2) ’26',s:'lang',t:'publication',v:'Psicologia Educativa',y:2026,st:'Published',lk:'/publication/2026-doubao-genai-efl',d:'Doubao as a GenAI scaffold in senior high school EFL writing.'},
       {id:'mjss',l:'Interpreting · MJSS ’25',s:'lang',t:'publication',v:'MJSS',y:2025,st:'Published',lk:'/publication/2025-pointing-to-context',d:'Human vs. machine interpreting from a relevance theory perspective.'},
       {id:'idle-gai',l:'IDLE & GAI · Talk ’25',s:'lang',t:'talk',v:'Purdue AI in P-12',y:2025,st:'Presented',lk:null,d:'Extramural GAI-mediated IDLE and pragmatic competence of Chinese undergraduates.'},
@@ -583,6 +584,17 @@ author_profile: true
 <p class="stats">
   <a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot; Citation: {{ site.data.scholar.citations_all }} &middot; h-index: {{ site.data.scholar.h_index_all }}
 </p>
+
+<div class="pub-yr"><h3>2027</h3><div>
+
+<a class="pub-item" href="/publication/2027-less-convenience-more-agency">
+  <div class="pub-item__bd">
+    <p class="pub-item__t">Less Convenience, More Agency: A Randomised Trial of Productive Friction in GenAI-Assisted Writing <span class="pub-badge pub-badge--q1">Q1 &middot; IF = 8.0</span></p>
+    <p class="pub-item__m">Fei, X., Xia, Y., Yang, P., Huang, W., <strong>*Tan, L.</strong>, &amp; Sun, L. &middot; <i>System, 145</i>, 104228</p>
+  </div>
+</a>
+
+</div></div>
 
 <div class="pub-yr"><h3>2026</h3><div>
 
