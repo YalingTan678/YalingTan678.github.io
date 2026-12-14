@@ -474,7 +474,7 @@ I believe great design serves learning. Whether it's a course interface, a confe
       <span class="design-tag" style="background:#ecfccb;color:#4d7c0f;">Responsible AI</span>
     </div>
     <div class="design-card__desc" style="margin-top:0.4rem;font-size:0.8rem;line-height:1.55;">
-      Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team is researching and designing an approachable assessment that helps organizations identify strengths, risks, and next steps when creating, testing, launching, and improving human-centered, responsible AI-enabled experiences.
+      Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team designed an interactive post-assessment report that helps executives understand their organization&rsquo;s AI maturity stage, score, and next steps. The work moved from a literature review and comparative analysis through low-fidelity wireframes, comparative concept testing, and concept testing with the sponsor&rsquo;s leadership to mid-fidelity and high-fidelity prototypes.
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;margin-top:0.6rem;">
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://engineering.purdue.edu/ExStudio/teams-history/teams-fa26/','_blank')">Experience Studio Fall 2026 teams &rarr;</span>
