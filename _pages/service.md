@@ -347,6 +347,11 @@ My service philosophy is to strengthen academic communities through reliable and
 <h2>Honors, Awards &amp; Recognitions</h2>
 
 <div class="award-item">
+  <div style="flex:1"><strong>Student-Led Synergy Grant</strong><br><span style="font-size:0.85rem;color:#718096">College of Education, Purdue University &middot; Student Leader &middot; Orchestrating AI-Generated Materials in the Mathematics Classroom: Co-Designed Workshops with Teachers in Ireland</span></div>
+  <div class="award-right"><span class="award-amount">Awarded</span><br><span style="font-size:0.78rem;color:#718096">2026&ndash;27</span></div>
+</div>
+
+<div class="award-item">
   <div style="flex:1"><strong>Graduate Student Conference Support Award</strong><br><span style="font-size:0.85rem;color:#718096">Office of the Dean, College of Education, Purdue University &middot; AECT 2026 International Convention, Chicago</span></div>
   <div class="award-right"><span class="award-amount">$500</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
