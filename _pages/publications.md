@@ -590,7 +590,7 @@ author_profile: true
 <a class="pub-item" href="/publication/2027-less-convenience-more-agency">
   <div class="pub-item__bd">
     <p class="pub-item__t">Less Convenience, More Agency: A Randomised Trial of Productive Friction in GenAI-Assisted Writing <span class="pub-badge pub-badge--q1">Q1 &middot; IF = 8.0</span></p>
-    <p class="pub-item__m">Fei, X., Xia, Y., Yang, P., Huang, W., <strong>*Tan, L.</strong>, &amp; Sun, L. &middot; <i>System, 145</i>, 104228</p>
+    <p class="pub-item__m">Fei, X., Xia, Y., Yang, P., Huang, W., <strong>Tan, L.</strong>, &amp; Sun, L. &middot; <i>System, 145</i>, 104228</p>
   </div>
 </a>
 
