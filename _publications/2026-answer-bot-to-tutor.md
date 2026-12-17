@@ -6,7 +6,7 @@ excerpt: 'A design case of PeteChat, a course-aligned, guardrailed AI tutor buil
 date: 2026-06-11
 venue: 'Invited book chapter, Springer (in press)'
 publication_type: "book chapter"
-authors: 'Li, B., <strong>*Tan, L.</strong>, Zakharov, W., Qiu, Q., & Acton, C.'
+authors: 'Li, B., <strong>Tan, L.</strong>, Zakharov, W., Qiu, Q., & Acton, C.'
 badge: 'In Press'
 ---
 

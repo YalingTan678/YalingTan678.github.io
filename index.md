@@ -71,7 +71,7 @@ last_modified_at: 2026-09-30
   <!-- ===== 3D Globe (takes over when WebGL is available) ===== -->
   <style>
     .jglobe-wrap{position:relative;display:none;margin:0 0 1.4rem;background:#000;
-      border:1px solid #1a2233;border-radius:16px;overflow:hidden;height:520px}
+      border:1px solid #1a2233;border-radius:16px;overflow:hidden;height:clamp(380px,32vw,80vh)}
     .jglobe-hint{position:absolute;left:14px;bottom:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);pointer-events:none}
     .jglobe-zoom{position:absolute;right:14px;bottom:12px;display:flex;flex-direction:column;gap:6px;z-index:6}
     .jglobe-zoom button{width:30px;height:30px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);

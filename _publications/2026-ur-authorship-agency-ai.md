@@ -1,6 +1,7 @@
 ---
 title: "Whose Words Are These? University Faculty Perspectives on Originality and AI-Mediated Composition"
 collection: publications
+published: false
 permalink: /publication/ur-authorship-agency-ai
 excerpt: 'Investigating how higher education instructors navigate questions of authorship and authenticity as AI tools reshape student writing.'
 date: 2026-03-02

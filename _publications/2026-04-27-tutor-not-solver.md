@@ -7,9 +7,9 @@ date: 2026-04-27
 venue: 'arXiv preprint (cs.HC)'
 publication_type: "preprint"
 paperurl: 'https://arxiv.org/abs/2606.09845'
-authors: 'Li, B., <strong>*Tan, L.</strong>, Zakharov, W., Qiu, Q., & Acton, C.'
+authors: 'Li, B., <strong>Tan, L.</strong>, Zakharov, W., Acton, C. B., & Qiu, Q.'
 badge: 'Preprint'
-citation: 'Li, B., *Tan, L., Zakharov, W., Qiu, Q., & Acton, C. B. (2026). Tutor, not solver: Designing a guardrailed AI assistant for learning in higher education: A design case of PeteChat. <i>arXiv</i>. https://arxiv.org/abs/2606.09845'
+citation: 'Li, B., Tan, L., Zakharov, W., Acton, C. B., & Qiu, Q. (2026). Tutor, not solver: Designing a guardrailed AI assistant for learning in higher education: A design case of PeteChat. <i>arXiv</i>. https://arxiv.org/abs/2606.09845'
 ---
 
 ![Figure 1. From generic answer bots to a guardrailed, course-aligned tutor](/images/pubs/petechat-arxiv-positioning.jpg)

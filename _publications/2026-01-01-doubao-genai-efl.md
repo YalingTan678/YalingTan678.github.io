@@ -7,9 +7,9 @@ date: 2026-01-01
 venue: 'Psicologia Educativa'
 publication_type: "journal"
 paperurl: 'https://doi.org/10.22201/fpsic.24486957e.2026.14.181'
-authors: 'Wang, S. & <strong>*Tan, L.</strong>'
+authors: 'Wang, S. & <strong>Tan, L.</strong>'
 badge: 'Q2'
-citation: 'Wang, S. & *Tan, L. (2026). Doubao as a GenAI scaffold in senior high school EFL writing: A practice-oriented framework for improving writing performance. <i>Psicologia Educativa, 14</i>, 19–33.'
+citation: 'Wang, S. & Tan, L. (2026). Doubao as a GenAI scaffold in senior high school EFL writing: A practice-oriented framework for improving writing performance. <i>Psicologia Educativa, 14</i>, 19–33.'
 ---
 
 ## Abstract
