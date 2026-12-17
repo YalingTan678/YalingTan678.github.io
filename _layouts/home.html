@@ -258,9 +258,31 @@ layout: compress
         position: relative;
         width: 100%;
         display: block;
-        mix-blend-mode: multiply; /* let the wash tint through the white */
       }
-      .lt-hero-art__stage { position: relative; }
+      .lt-hero-art__stage { position: relative; mix-blend-mode: multiply; /* let the wash tint through the white */ }
+      /* motion layer, see _includes/hero-motion.html */
+      .hm { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+      .hm-pop { animation: hmPop 12s ease-in-out infinite; }
+      @keyframes hmPop { 0%, 7%, 100% { transform: none; } 2.5% { transform: scale(var(--g)); } }
+      .hm-star { animation: hmStar 2.8s ease-in-out infinite; }
+      @keyframes hmStar { 0%, 100% { transform: none; } 50% { transform: scale(1.4); } }
+      .hm-float { animation: hmFloat 3.6s ease-in-out infinite; }
+      @keyframes hmFloat { 0%, 100% { transform: none; } 50% { transform: translateY(-5px); } }
+      .hm-glow { opacity: 0; mix-blend-mode: multiply; animation: hmGlow 12s ease-in-out infinite; }
+      @keyframes hmGlow { 0%, 31%, 78%, 100% { opacity: 0; } 35%, 43%, 51%, 59% { opacity: 1; } 39%, 47%, 55% { opacity: .55; } }
+      .hm-blink { opacity: 0; animation: hmBlink 4s steps(1) infinite; }
+      .hm-blink ellipse { fill: #fdfdfd; }
+      .hm-blink path { fill: none; stroke: #111; stroke-width: 2.4; stroke-linecap: round; }
+      @keyframes hmBlink { 0%, 95% { opacity: 1; } 4%, 94.9% { opacity: 0; } }
+      .hm-signal { fill: none; stroke: #60a5fa; stroke-width: 2; opacity: 0; transform-origin: 755.5px 278px; animation: hmSignal 12s ease-out 4.6s infinite; }
+      @keyframes hmSignal { 0% { opacity: .9; transform: none; } 8%, 100% { opacity: 0; transform: scale(2.4); } }
+      .hm-run { fill: none; stroke-width: 13; stroke-linecap: round; stroke-dasharray: 0 200; opacity: 0; animation: hmRun 12s ease-in-out infinite; }
+      @keyframes hmRun { 0% { stroke-dashoffset: 0; opacity: 0; } 1% { opacity: 1; } 10% { stroke-dashoffset: -100; opacity: 1; } 11%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+      .hm-mark { fill: #fde047; opacity: 0; mix-blend-mode: multiply; animation: hmMark 12s ease infinite; }
+      @keyframes hmMark { 0%, 12%, 100% { opacity: 0; } 3%, 8% { opacity: .45; } }
+      .hm-steam { fill: none; stroke: #b8b8c4; stroke-width: 2.2; stroke-linecap: round; opacity: 0; animation: hmSteam 4s ease-in-out infinite; }
+      @keyframes hmSteam { 0% { opacity: 0; transform: translateY(5px); } 45% { opacity: .75; } 100% { opacity: 0; transform: translateY(-6px); } }
+      @media (prefers-reduced-motion: reduce) { .hm { display: none; } }
       .lt-hero-flow {
         position: absolute;
         inset: 0;
@@ -705,6 +727,7 @@ layout: compress
         <div class="lt-hero-art">
           <div class="lt-hero-art__stage">
             <img src="{{ base_path }}/images/hero-monoline.jpg" alt="Continuous-line illustration of Lily reading a book with a small robot companion">
+            {% include hero-motion.html %}
           </div>
         </div>
 
