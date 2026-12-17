@@ -9,9 +9,9 @@ author_profile: true
   .svc-content { font-size: 0.95rem; line-height: 1.75; }
   .svc-content h2 {
     font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: #2a7ae2;
+    text-transform: uppercase; color: #4375c0;
     margin-top: 1.6rem; margin-bottom: 0.8rem;
-    padding-bottom: 0.4rem; border-bottom: 2px solid #eef4ff;
+    padding-bottom: 0.4rem; border-bottom: 2px solid #f1f5fc;
   }
   .svc-content .philosophy {
     position: relative;
@@ -28,8 +28,8 @@ author_profile: true
     transition: box-shadow .4s, border-color .4s;
   }
   .svc-content .philosophy:hover {
-    box-shadow: 0 4px 24px rgba(99,102,241,.1);
-    border-color: rgba(139,92,246,.2);
+    box-shadow: 0 4px 24px rgba(75, 114, 204,.1);
+    border-color: rgba(73, 113, 204,.2);
   }
   .svc-content .philosophy::before {
     content: "\201C";
@@ -37,7 +37,7 @@ author_profile: true
     top: -0.1rem; left: 0.8rem;
     font-size: 3.5rem;
     font-family: Georgia, serif;
-    color: rgba(139,92,246,.12);
+    color: rgba(73, 113, 204,.12);
     line-height: 1;
   }
   .svc-content .philosophy::after {
@@ -45,7 +45,7 @@ author_profile: true
     position: absolute;
     bottom: 0; left: 0; right: 0;
     height: 3px;
-    background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899, #f59e0b);
+    background: linear-gradient(90deg, #4b72cc, #4971cc, #c9755c, #c97d32);
     border-radius: 0 0 14px 14px;
     opacity: 0;
     transition: opacity .4s;
@@ -60,7 +60,7 @@ author_profile: true
     gap: 1.1rem;
     margin-bottom: 1.1rem;
     padding-bottom: 1.1rem;
-    border-bottom: 1px solid #e8edf5;
+    border-bottom: 1px solid #e3ecfa;
     align-items: flex-start;
   }
   .svc-card:last-child { border-bottom: none; }
@@ -71,7 +71,7 @@ author_profile: true
     height: 132px;
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    box-shadow: 0 8px 24px rgba(15, 25, 41, 0.06);
   }
   .svc-card__img img {
     width: 100%;
@@ -95,7 +95,7 @@ author_profile: true
   .svc-card__org {
     font-weight: 650;
     font-size: 0.88rem;
-    color: #1a1a2e;
+    color: #151a26;
     line-height: 1.3;
   }
   .svc-card__meta {
@@ -107,7 +107,7 @@ author_profile: true
   }
   .svc-card__role {
     font-size: 0.78rem;
-    color: #2a7ae2;
+    color: #4375c0;
     font-weight: 500;
     margin-bottom: 0.18rem;
   }
@@ -130,7 +130,7 @@ author_profile: true
     left: 0; top: 0.6em;
     width: 5px; height: 5px;
     border-radius: 50%;
-    background: #2a7ae2;
+    background: #4375c0;
     opacity: 0.45;
   }
 
@@ -141,7 +141,7 @@ author_profile: true
     height: 132px;
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    box-shadow: 0 8px 24px rgba(15, 25, 41, 0.06);
     position: relative;
     cursor: pointer;
   }
@@ -219,7 +219,7 @@ author_profile: true
   .svc-content .award-item {
     display: flex; justify-content: space-between;
     align-items: center; gap: 0.5rem;
-    padding: 0.4rem 0; border-bottom: 1px solid #e8edf5;
+    padding: 0.4rem 0; border-bottom: 1px solid #e3ecfa;
     line-height: 1.5;
   }
   .svc-content .award-item strong { font-size: 0.88rem; }
@@ -232,8 +232,8 @@ author_profile: true
     text-align: right; flex-shrink: 0; min-width: 90px;
   }
   .svc-content .award-amount {
-    font-size: 0.78rem; color: #22c55e; font-weight: 600;
-    background: #f0fdf4; padding: 0.1rem 0.45rem; border-radius: 6px;
+    font-size: 0.78rem; color: #4384a4; font-weight: 600;
+    background: #f1f5fc; padding: 0.1rem 0.45rem; border-radius: 6px;
     display: inline-block;
   }
   .svc-cert-thumb {
@@ -250,18 +250,18 @@ author_profile: true
     width: 88px;
     height: 62px;
     object-fit: cover;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e3ecfa;
     border-radius: 6px;
-    box-shadow: 0 3px 10px rgba(15,23,42,.12);
+    box-shadow: 0 3px 10px rgba(15, 25, 41,.12);
     transition: transform .25s, box-shadow .25s;
   }
   .svc-cert-thumb:hover img,
   .svc-cert-thumb:focus-visible img {
     transform: scale(1.08);
-    box-shadow: 0 6px 18px rgba(15,23,42,.2);
+    box-shadow: 0 6px 18px rgba(15, 25, 41,.2);
   }
   .svc-cert-thumb:focus-visible {
-    outline: 2px solid #2a7ae2;
+    outline: 2px solid #4375c0;
     outline-offset: 3px;
   }
 </style>
@@ -373,7 +373,7 @@ My service philosophy is to strengthen academic communities through reliable and
 
 <div class="award-item">
   <span style="flex-shrink:0;cursor:pointer" title="View certificate" onclick="openSvcLightbox('/images/service/wdea-cert.jpg')">
-    <img src="/images/service/wdea-cert.jpg" alt="WDEA Top 10 Best Practices in AIED certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e8edf5;box-shadow:0 3px 10px rgba(15,23,42,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
+    <img src="/images/service/wdea-cert.jpg" alt="WDEA Top 10 Best Practices in AIED certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e3ecfa;box-shadow:0 3px 10px rgba(15, 25, 41,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
   </span>
   <div style="flex:1"><strong>Top 10 Best Practices in AIED</strong><br><span style="font-size:0.85rem;color:#718096">World Digital Education Alliance (WDEA), for the PeteChat guardrailed AI assistant</span></div>
   <div class="award-right"><span class="award-amount">Top 10</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
@@ -381,7 +381,7 @@ My service philosophy is to strengthen academic communities through reliable and
 
 <div class="award-item">
   <span style="flex-shrink:0;cursor:pointer" title="View certificate" onclick="openSvcLightbox('/images/service/shahlab-cert.jpg')">
-    <img src="/images/service/shahlab-cert.jpg" alt="ShahLab.AI AI for Social Good Seed Grant Funding Competition certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e8edf5;box-shadow:0 3px 10px rgba(15,23,42,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
+    <img src="/images/service/shahlab-cert.jpg" alt="ShahLab.AI AI for Social Good Seed Grant Funding Competition certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e3ecfa;box-shadow:0 3px 10px rgba(15, 25, 41,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
   </span>
   <div style="flex:1"><strong>Seeding Solutions Phase 1 Award</strong><br><span style="font-size:0.85rem;color:#718096">ShahLab.AI AI for Social Good Seed Grant Funding Competition, Purdue University, for PeteChat &middot; VIP AI for Education Team &middot; Graduate Assistant &middot; Advanced to Phase 2 (certificate of recognition, Oct 2026)</span></div>
   <div class="award-right"><span class="award-amount">$2,000</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
@@ -433,7 +433,7 @@ My service philosophy is to strengthen academic communities through reliable and
 
 <div class="award-item">
   <span style="flex-shrink:0;cursor:pointer" title="View certificate" onclick="openSvcLightbox('/images/service/qm-appqmr-cert.jpg')">
-    <img src="/images/service/qm-appqmr-cert.jpg" alt="Independent Applying the QM Rubric (APPQMR) certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e8edf5;box-shadow:0 3px 10px rgba(15,23,42,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
+    <img src="/images/service/qm-appqmr-cert.jpg" alt="Independent Applying the QM Rubric (APPQMR) certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e3ecfa;box-shadow:0 3px 10px rgba(15, 25, 41,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
   </span>
   <div style="flex:1"><strong>Quality Matters Rubric Workshop (7th ed.) Certificate</strong><br><span style="font-size:0.85rem;color:#718096">Quality Matters &middot; October 2025</span></div>
 </div>

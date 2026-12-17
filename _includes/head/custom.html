@@ -73,13 +73,13 @@
 
   .masthead {
     background:
-      radial-gradient(circle at var(--m1) 20%, #241D9Aee 0%, transparent 40%),
-      radial-gradient(circle at var(--m2) 80%, #F75092dd 0%, transparent 45%),
-      radial-gradient(ellipse at var(--m3) 50%, #9F50D3cc 0%, transparent 50%),
-      radial-gradient(circle at var(--m4) 70%, #F75092bb 0%, transparent 35%),
-      radial-gradient(ellipse at var(--m5) 30%, #241D9Abb 0%, transparent 40%),
-      radial-gradient(circle at 50% 50%, #9F50D3aa 0%, transparent 60%),
-      linear-gradient(120deg, #241D9A, #9F50D3, #F75092, #E0EAFF, #9F50D3, #241D9A) !important;
+      radial-gradient(circle at var(--m1) 20%, #dfe9f8ee 0%, transparent 40%),
+      radial-gradient(circle at var(--m2) 80%, #cfdff5dd 0%, transparent 45%),
+      radial-gradient(ellipse at var(--m3) 50%, #fdf5e6cc 0%, transparent 50%),
+      radial-gradient(circle at var(--m4) 70%, #cfdff5bb 0%, transparent 35%),
+      radial-gradient(ellipse at var(--m5) 30%, #dfe9f8bb 0%, transparent 40%),
+      radial-gradient(circle at 50% 50%, #2c4f9eaa 0%, transparent 60%),
+      linear-gradient(120deg, #dfe9f8, #fdf5e6, #cfdff5, #fde6c2, #fdf5e6, #dfe9f8) !important;
     animation: meshFlow 15s ease-in-out infinite !important;
     border-bottom: none !important;
   }
@@ -100,7 +100,7 @@
     text-shadow: 0 1px 3px rgba(0,0,0,0.15);
   }
   .masthead .greedy-nav a:hover {
-    color: #f0e6ff !important;
+    color: #eaf1fb !important;
   }
   .masthead__menu-item {
     background-color: transparent !important;
@@ -116,7 +116,7 @@
     background: transparent !important;
   }
   .masthead .hidden-links {
-    background: rgba(80, 30, 140, 0.95) !important;
+    background: rgba(31, 54, 109, 0.95) !important;
     border: none !important;
   }
   .masthead .hidden-links li {
@@ -126,6 +126,11 @@
   #theme-toggle i {
     color: #fff !important;
   }
+
+  /* light navigation bar: navy text */
+  .masthead .greedy-nav a, .masthead .greedy-nav button, #theme-toggle i { color: #1f3263 !important; text-shadow: none; }
+  .masthead .greedy-nav a:hover { color: #2c4f9e !important; }
+  .masthead .hidden-links { background: rgba(253, 246, 234, 0.98) !important; }
 
   /* Sidebar icon brand colors (fix specificity for single-layout pages) */
   .author__urls.social-icons .fa-envelope { color: #b91c1c !important; }
@@ -145,45 +150,45 @@
   [data-theme="dark"] .svc-content h2,
   [data-theme="dark"] .teach-content h2,
   [data-theme="dark"] .pub-page h2 {
-    color: #93c5fd !important;
-    border-bottom-color: #334155 !important;
+    color: #acc2e3 !important;
+    border-bottom-color: #313f52 !important;
   }
   [data-theme="dark"] .philosophy,
   [data-theme="dark"] .research-stmt {
-    background: linear-gradient(135deg, #1e1b4b 0%, #1a1a3e 40%, #2d1b3d 100%) !important;
+    background: linear-gradient(135deg, #16223e 0%, #151e33 40%, #161f32 100%) !important;
     color: #e2e8f0 !important;
-    border-color: rgba(139,92,246,0.2) !important;
+    border-color: rgba(73, 113, 204,0.2) !important;
   }
   [data-theme="dark"] .svc-card,
   [data-theme="dark"] .teach-card,
   [data-theme="dark"] .pub-card {
-    background: #1e293b !important;
-    border-color: #334155 !important;
+    background: #1d2839 !important;
+    border-color: #313f52 !important;
     color: #e2e8f0 !important;
   }
   [data-theme="dark"] .svc-card__org,
   [data-theme="dark"] .teach-card__org,
   [data-theme="dark"] .pub-card__title {
-    color: #f1f5f9 !important;
+    color: #eef4fc !important;
   }
   [data-theme="dark"] .svc-card__desc li,
   [data-theme="dark"] .teach-card__desc li,
   [data-theme="dark"] .pub-card__excerpt {
-    color: #cbd5e1 !important;
+    color: #cbd4e1 !important;
   }
   [data-theme="dark"] .svc-card__meta,
   [data-theme="dark"] .teach-card__meta,
   [data-theme="dark"] .pub-card__authors,
   [data-theme="dark"] .pub-card__venue {
-    color: #94a3b8 !important;
+    color: #8e9db4 !important;
   }
   [data-theme="dark"] .award-item {
-    border-bottom-color: #334155 !important;
+    border-bottom-color: #313f52 !important;
     color: #e2e8f0 !important;
   }
   [data-theme="dark"] .award-amount {
-    background: #064e3b !important;
-    color: #34d399 !important;
+    background: #18303c !important;
+    color: #5095b7 !important;
   }
 </style>
 
@@ -228,8 +233,8 @@
   (function() {
     if (matchMedia('(hover: none)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var lastX = null, lastY = null, live = 0, MAX = 36;
-    var GOLD = ['#FFD54F', '#FFC107', '#FFE082'];
-    var PINK = ['#F75092', '#FFB1D4', '#F8BBD0'];
+    var GOLD = ['#daa46d', '#cc8034', '#e6c09b'];
+    var PINK = ['#6d93c9', '#eccec4', '#eccfc7'];
     document.addEventListener('mousemove', function(e) {
       if (lastX !== null) {
         var d = Math.hypot(e.clientX - lastX, e.clientY - lastY);

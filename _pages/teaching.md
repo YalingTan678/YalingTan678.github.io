@@ -9,9 +9,9 @@ author_profile: true
   .teach-content { font-size: 0.95rem; line-height: 1.75; }
   .teach-content h2 {
     font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: #2a7ae2;
+    text-transform: uppercase; color: #4375c0;
     margin-top: 2.2rem; margin-bottom: 1rem;
-    padding-bottom: 0.4rem; border-bottom: 2px solid #eef4ff;
+    padding-bottom: 0.4rem; border-bottom: 2px solid #f1f5fc;
   }
   .teach-content .philosophy {
     position: relative;
@@ -28,8 +28,8 @@ author_profile: true
     transition: box-shadow .4s, border-color .4s;
   }
   .teach-content .philosophy:hover {
-    box-shadow: 0 4px 24px rgba(99,102,241,.1);
-    border-color: rgba(139,92,246,.2);
+    box-shadow: 0 4px 24px rgba(75, 114, 204,.1);
+    border-color: rgba(73, 113, 204,.2);
   }
   .teach-content .philosophy::before {
     content: "\201C";
@@ -37,7 +37,7 @@ author_profile: true
     top: -0.1rem; left: 0.8rem;
     font-size: 3.5rem;
     font-family: Georgia, serif;
-    color: rgba(139,92,246,.12);
+    color: rgba(73, 113, 204,.12);
     line-height: 1;
   }
   .teach-content .philosophy::after {
@@ -47,7 +47,7 @@ author_profile: true
     height: 3px;
     opacity: 0;
     transition: opacity .4s;
-    background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899, #f59e0b);
+    background: linear-gradient(90deg, #4b72cc, #4971cc, #c9755c, #c97d32);
     border-radius: 0 0 14px 14px;
   }
   .teach-content .philosophy:hover::after {
@@ -60,7 +60,7 @@ author_profile: true
     gap: 1.5rem;
     margin-bottom: 1.2rem;
     padding: 1.2rem;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e3ecfa;
     border-radius: 14px;
     background: #fff;
     align-items: flex-start;
@@ -71,8 +71,8 @@ author_profile: true
   }
   .teach-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
-    border-color: #2a7ae2;
+    box-shadow: 0 12px 32px rgba(15, 25, 41, 0.08);
+    border-color: #4375c0;
     color: inherit;
     text-decoration: none;
   }
@@ -83,7 +83,7 @@ author_profile: true
     height: 150px;
     border-radius: 10px;
     overflow: hidden;
-    background: linear-gradient(135deg, #eef4ff, #f8fafc);
+    background: linear-gradient(135deg, #f1f5fc, #f8fafc);
   }
   .teach-card__img img {
     width: 100%;
@@ -100,7 +100,7 @@ author_profile: true
     align-items: center;
     justify-content: center;
     font-size: 2.5rem;
-    color: #94a3b8;
+    color: #8e9db4;
   }
 
   .teach-card__body { flex: 1; min-width: 0; }
@@ -115,7 +115,7 @@ author_profile: true
   .teach-card__org {
     font-weight: 650;
     font-size: 1rem;
-    color: #1a1a2e;
+    color: #151a26;
     line-height: 1.4;
   }
   .teach-card__meta {
@@ -127,7 +127,7 @@ author_profile: true
   }
   .teach-card__role {
     font-size: 0.88rem;
-    color: #2a7ae2;
+    color: #4375c0;
     font-weight: 500;
     margin-bottom: 0.5rem;
   }
@@ -150,7 +150,7 @@ author_profile: true
     left: 0; top: 0.6em;
     width: 5px; height: 5px;
     border-radius: 50%;
-    background: #2a7ae2;
+    background: #4375c0;
     opacity: 0.45;
   }
   .teach-card__link {
@@ -158,7 +158,7 @@ author_profile: true
     align-items: center;
     gap: 0.3rem;
     font-size: 0.78rem;
-    color: #2a7ae2;
+    color: #4375c0;
     margin-top: 0.5rem;
     font-weight: 500;
   }
@@ -207,7 +207,7 @@ My teaching philosophy is grounded in the belief that language acquisition is mo
       <li>Lead the Assessment and Course Improvement workstream, collecting and analyzing student feedback and learning data to inform revisions to course design and delivery.</li>
     </ul>
     <figure style="margin:.7rem 0 .5rem">
-      <img src="/images/teaching/honors-gla-allfiredup.jpg" alt="Honors College GLA team gathering at All Fired Up" style="width:150px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid #eee9f3;display:block;transition:transform .3s,box-shadow .3s;transform-origin:left center" onmouseover="this.style.transform='scale(2.2)';this.style.boxShadow='0 10px 30px rgba(30,27,75,.25)';this.style.position='relative';this.style.zIndex=5" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.zIndex=''">
+      <img src="/images/teaching/honors-gla-allfiredup.jpg" alt="Honors College GLA team gathering at All Fired Up" style="width:150px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid #e2ecfa;display:block;transition:transform .3s,box-shadow .3s;transform-origin:left center" onmouseover="this.style.transform='scale(2.2)';this.style.boxShadow='0 10px 30px rgba(22, 34, 62,.25)';this.style.position='relative';this.style.zIndex=5" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.zIndex=''">
       <figcaption style="font-size:.75rem;color:#718096;margin-top:4px">Honors College GLA team gathering at All Fired Up, Fall 2026</figcaption>
     </figure>
     <span class="teach-card__link">Visit Honors College &rarr;</span>

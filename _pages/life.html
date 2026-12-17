@@ -14,12 +14,12 @@ permalink: /life/
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-    html,body{width:100%;overflow-x:hidden;font-family:'Inter',system-ui,sans-serif;background:#faf8ff;color:#1e1b4b}
+    html,body{width:100%;overflow-x:hidden;font-family:'Inter',system-ui,sans-serif;background:#fffdf9;color:#16223e}
     body.detail-active{overflow-y:auto}
     body:not(.detail-active){overflow-y:hidden;height:100vh}
     ::-webkit-scrollbar{width:5px}
     ::-webkit-scrollbar-track{background:transparent}
-    ::-webkit-scrollbar-thumb{background:rgba(124,58,237,0.15);border-radius:3px}
+    ::-webkit-scrollbar-thumb{background:rgba(53, 94, 189,0.15);border-radius:3px}
 
     .film-grain{position:fixed;top:0;left:0;width:100%;height:100%;z-index:9998;pointer-events:none;opacity:0.03;
       background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -33,13 +33,13 @@ permalink: /life/
     @property --m5 { syntax:'<percentage>'; initial-value:70%; inherits:false; }
     .lt-nav{position:fixed;top:0;left:0;right:0;z-index:200;
       background:
-        radial-gradient(circle at var(--m1) 20%, #241D9Aee 0%, transparent 40%),
-        radial-gradient(circle at var(--m2) 80%, #F75092dd 0%, transparent 45%),
-        radial-gradient(ellipse at var(--m3) 50%, #9F50D3cc 0%, transparent 50%),
-        radial-gradient(circle at var(--m4) 70%, #F75092bb 0%, transparent 35%),
-        radial-gradient(ellipse at var(--m5) 30%, #241D9Abb 0%, transparent 40%),
-        radial-gradient(circle at 50% 50%, #9F50D3aa 0%, transparent 60%),
-        linear-gradient(120deg, #241D9A, #9F50D3, #F75092, #E0EAFF, #9F50D3, #241D9A);
+        radial-gradient(circle at var(--m1) 20%, #dfe9f8ee 0%, transparent 40%),
+        radial-gradient(circle at var(--m2) 80%, #cfdff5dd 0%, transparent 45%),
+        radial-gradient(ellipse at var(--m3) 50%, #fdf5e6cc 0%, transparent 50%),
+        radial-gradient(circle at var(--m4) 70%, #cfdff5bb 0%, transparent 35%),
+        radial-gradient(ellipse at var(--m5) 30%, #dfe9f8bb 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, #2c4f9eaa 0%, transparent 60%),
+        linear-gradient(120deg, #dfe9f8, #fdf5e6, #cfdff5, #fde6c2, #fdf5e6, #dfe9f8);
       animation:meshFlow 15s ease-in-out infinite;
       padding:0 3rem}
     @keyframes meshFlow{
@@ -70,10 +70,10 @@ permalink: /life/
     /* ====== LAYER 1: Card Gallery ====== */
     #layer1{position:fixed;top:0;left:0;width:100%;height:100%;z-index:10;display:flex;align-items:center;justify-content:center;overflow:hidden}
     #layer1 .title-text{position:absolute;top:84px;left:50%;transform:translateX(-50%);text-align:center;z-index:12;pointer-events:none}
-    #layer1 .title-text h1{font-family:'Bodoni Moda',Didot,'Playfair Display',serif;font-size:clamp(2rem,4.2vw,3.2rem);font-weight:400;letter-spacing:0.02em;background:linear-gradient(100deg,#241D9A 5%,#9F50D3 45%,#F75092 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    #layer1 .title-text p{font-size:0.65rem;color:rgba(30,27,75,0.22);margin-top:0.25rem;letter-spacing:0.15em;text-transform:uppercase}
+    #layer1 .title-text h1{font-family:'Bodoni Moda',Didot,'Playfair Display',serif;font-size:clamp(2rem,4.2vw,3.2rem);font-weight:400;letter-spacing:0.02em;background:linear-gradient(100deg,#1f3263 5%,#2c4f9e 45%,#6d93c9 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    #layer1 .title-text p{font-size:0.65rem;color:rgba(22, 34, 62,0.22);margin-top:0.25rem;letter-spacing:0.15em;text-transform:uppercase}
     #layer1 .title-text .stmt{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(0.95rem,1.35vw,1.12rem);
-      line-height:1.9;color:#1e1b4b;letter-spacing:0.01em;text-transform:none;margin:0.7rem 0 0.55rem;
+      line-height:1.9;color:#16223e;letter-spacing:0.01em;text-transform:none;margin:0.7rem 0 0.55rem;
       opacity:0;animation:stmtIn 1.4s ease 0.9s forwards}
     @keyframes stmtIn{to{opacity:1}}
     @media (prefers-reduced-motion:reduce){#layer1 .title-text .stmt{animation:none;opacity:1}}
@@ -82,34 +82,34 @@ permalink: /life/
     .gallery-stage{width:100%;height:100%;position:relative;transform:translateY(5.5vh)}
 
     .gcard{position:absolute;left:50%;top:50%;border-radius:12px;overflow:visible;will-change:transform,opacity;backface-visibility:hidden;
-      border:1px solid rgba(255,255,255,0.4);box-shadow:0 2px 8px rgba(30,27,75,0.08),0 25px 70px rgba(30,27,75,0.12);
+      border:1px solid rgba(255,255,255,0.4);box-shadow:0 2px 8px rgba(22, 34, 62,0.08),0 25px 70px rgba(22, 34, 62,0.12);
       transition:box-shadow 0.45s ease,filter 0.45s ease}
     .gcard--main{cursor:pointer}
-    .gcard--main.hovered{box-shadow:0 4px 12px rgba(124,58,237,0.15),0 40px 100px rgba(124,58,237,0.2),0 0 40px rgba(247,80,146,0.08)}
+    .gcard--main.hovered{box-shadow:0 4px 12px rgba(53, 94, 189,0.15),0 40px 100px rgba(53, 94, 189,0.2),0 0 40px rgba(109, 147, 201,0.08)}
     .gcard__img{width:100%;height:100%;background-size:cover;background-position:center;position:absolute;top:0;left:0;border-radius:12px;filter:contrast(1.04) saturate(1.1)}
     .gcard::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,0.18) 0%,transparent 40%,transparent 60%,rgba(255,255,255,0.05) 100%);pointer-events:none;z-index:2}
 
     .gcard__mascot{position:absolute;top:0;right:18px;width:26%;transform:translateY(-55%);z-index:4;pointer-events:none;
-      filter:drop-shadow(0 3px 8px rgba(30,27,75,0.18))}
+      filter:drop-shadow(0 3px 8px rgba(22, 34, 62,0.18))}
     .gcard__overlay{position:absolute;bottom:0;left:0;right:0;padding:1.5rem 1.2rem;z-index:3;border-radius:0 0 12px 12px;background:linear-gradient(transparent 0%,rgba(0,0,0,0.55) 100%);display:flex;flex-direction:column;gap:0.25rem}
     .gcard__label{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,0.3)}
     .gcard__explore{font-size:0.65rem;font-weight:500;color:rgba(255,255,255,0.6);letter-spacing:0.12em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:opacity 0.35s,transform 0.35s}
     .gcard--main.hovered .gcard__explore{opacity:1;transform:translateY(0)}
 
     /* ====== LAYER 2: Photo Masonry Gallery ====== */
-    #layer2{display:none;position:relative;z-index:10;min-height:100vh;background:#faf8ff}
+    #layer2{display:none;position:relative;z-index:10;min-height:100vh;background:#fffdf9}
 
-    .back-btn{position:fixed;top:11px;left:7rem;z-index:300;background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);
-      color:#5b21b6;padding:0.4rem 1rem;border-radius:30px;font-size:0.72rem;font-weight:600;font-family:'Inter',sans-serif;
+    .back-btn{position:fixed;top:11px;left:7rem;z-index:300;background:rgba(53, 94, 189,0.15);border:1px solid rgba(53, 94, 189,0.3);
+      color:#27448a;padding:0.4rem 1rem;border-radius:30px;font-size:0.72rem;font-weight:600;font-family:'Inter',sans-serif;
       letter-spacing:0.08em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:all 0.3s;display:none}
-    .back-btn:hover{background:rgba(124,58,237,0.25);color:#1e1b4b}
+    .back-btn:hover{background:rgba(53, 94, 189,0.25);color:#16223e}
 
     /* Masonry grid */
     .masonry{columns:4;column-gap:12px;padding:80px 2rem 3rem;max-width:1400px;margin:0 auto}
     .masonry .mphoto{break-inside:avoid;margin-bottom:12px;border-radius:12px;overflow:hidden;position:relative;
       opacity:0;transform:translateY(40px) scale(0.95);transition:transform 0.4s ease,box-shadow 0.4s ease}
     .masonry .mphoto.vis{opacity:1;transform:translateY(0) scale(1)}
-    .masonry .mphoto:hover{transform:scale(1.03);box-shadow:0 20px 60px rgba(124,58,237,0.15);z-index:5}
+    .masonry .mphoto:hover{transform:scale(1.03);box-shadow:0 20px 60px rgba(53, 94, 189,0.15);z-index:5}
     .masonry .mphoto .ph{width:100%;display:block;border-radius:12px}
 
     @media(max-width:1100px){.masonry{columns:3}}
@@ -123,6 +123,9 @@ permalink: /life/
       #layer1 .title-text{top:58px}
     }
     @media(max-width:480px){.masonry{columns:1}}
+  /* light navigation bar: navy text */
+  .lt-nav__logo, .lt-nav__links a, .lt-nav__links a:hover, .lt-nav__links a.active, .lt-nav__hamburger { color: #1f3263; text-shadow: none; }
+  .lt-nav__links a::after { background: #1f3263; }
   </style>
 </head>
 <body>
@@ -421,7 +424,7 @@ window.addEventListener('resize', function() {
 /* ====== BG PARTICLES ====== */
 (function(){
   var ct = document.getElementById('bgParticles');
-  var cols = ['#7c3aed','#9f50d3','#f75092','#a78bfa','#f9a8d4','#c084fc','#8b5cf6'];
+  var cols = ['#355ebd','#2c4f9e','#6d93c9','#a1b5e4','#e8c4b9','#9db2e3','#4971cc'];
   for (var i = 0; i < 30; i++) {
     var d = document.createElement('div'); d.className = 'bg-dot';
     var s = 2 + Math.random() * 5, op = 0.08 + Math.random() * 0.18;
