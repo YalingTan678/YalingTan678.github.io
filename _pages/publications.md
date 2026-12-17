@@ -503,6 +503,7 @@ author_profile: true
     .meth-detail{max-height:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease,margin .4s ease;opacity:0;font-size:.62rem;color:#94a3b8;line-height:1.5;margin-top:0}
     .meth-card:hover .meth-detail{max-height:80px;opacity:1;margin-top:.5rem}
     .meth-dot{width:6px;height:6px;border-radius:50%;margin:8px auto 0;opacity:.4}
+    @media(max-width:600px){.meth-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
   <div class="meth-wrap" id="meth-cards">
     <!-- Card 1 -->

@@ -14,6 +14,7 @@ permalink: /life/
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    :root{--edge:clamp(1.25rem,3.5vw,8rem)}
     html,body{width:100%;overflow-x:hidden;font-family:'Inter',system-ui,sans-serif;background:#faf8ff;color:#1e1b4b}
     body.detail-active{overflow-y:auto}
     body:not(.detail-active){overflow-y:hidden;height:100vh}
@@ -41,7 +42,7 @@ permalink: /life/
         radial-gradient(circle at 50% 50%, #9F50D3aa 0%, transparent 60%),
         linear-gradient(120deg, #241D9A, #9F50D3, #F75092, #E0EAFF, #9F50D3, #241D9A);
       animation:meshFlow 15s ease-in-out infinite;
-      padding:0 3rem}
+      padding:0 var(--edge)}
     @keyframes meshFlow{
       0%  {--m1:5%; --m2:95%;--m3:40%;--m4:20%;--m5:75%}
       20% {--m1:35%;--m2:65%;--m3:70%;--m4:50%;--m5:15%}
@@ -49,7 +50,7 @@ permalink: /life/
       60% {--m1:90%;--m2:45%;--m3:60%;--m4:10%;--m5:85%}
       80% {--m1:50%;--m2:80%;--m3:25%;--m4:65%;--m5:30%}
       100%{--m1:5%; --m2:95%;--m3:40%;--m4:20%;--m5:75%}}
-    .lt-nav__inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+    .lt-nav__inner{display:flex;align-items:center;justify-content:space-between;height:60px}
     .lt-nav__logo{font-weight:700;font-size:1.15rem;color:#fff;letter-spacing:-0.02em;text-decoration:none;
       font-family:'Inter',system-ui,sans-serif;text-shadow:0 1px 3px rgba(0,0,0,0.15)}
     .lt-nav__links{display:flex;gap:1.8rem;list-style:none}
@@ -99,13 +100,14 @@ permalink: /life/
     /* ====== LAYER 2: Photo Masonry Gallery ====== */
     #layer2{display:none;position:relative;z-index:10;min-height:100vh;background:#faf8ff}
 
-    .back-btn{position:fixed;top:11px;left:7rem;z-index:300;background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);
+    .back-btn{position:fixed;top:11px;left:calc(var(--edge) + 5.5rem);z-index:300;background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);
       color:#5b21b6;padding:0.4rem 1rem;border-radius:30px;font-size:0.72rem;font-weight:600;font-family:'Inter',sans-serif;
       letter-spacing:0.08em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:all 0.3s;display:none}
     .back-btn:hover{background:rgba(124,58,237,0.25);color:#1e1b4b}
 
     /* Masonry grid */
-    .masonry{columns:4;column-gap:12px;padding:80px 2rem 3rem;max-width:1400px;margin:0 auto}
+    .masonry{columns:4;column-gap:12px;padding:80px var(--edge) 3rem}
+    @media(min-width:1800px){.masonry{columns:5}}
     .masonry .mphoto{break-inside:avoid;margin-bottom:12px;border-radius:12px;overflow:hidden;position:relative;
       opacity:0;transform:translateY(40px) scale(0.95);transition:transform 0.4s ease,box-shadow 0.4s ease}
     .masonry .mphoto.vis{opacity:1;transform:translateY(0) scale(1)}
