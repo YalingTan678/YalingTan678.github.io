@@ -20,35 +20,35 @@
 
 /* 按钮颜色分类 */
 .btn-publications {
-  background-color: #0077cc;
+  background-color: #293da3;
 }
 .btn-publications:hover {
-  background-color: #005fa3;
+  background-color: #213182;
 }
 
 .btn-research {
-  background-color: #2e8b57;
+  background-color: #2e678b;
 }
 .btn-research:hover {
-  background-color: #246b45;
+  background-color: #24506b;
 }
 
 .btn-teaching {
-  background-color: #f57c00;
+  background-color: #d34b22;
 }
 .btn-teaching:hover {
-  background-color: #e66b00;
+  background-color: #c64720;
 }
 
 /* 链接样式 */
 a {
-  color: #0077cc;
+  color: #293da3;
   text-decoration: none;
   font-weight: 500;
 }
 a:hover {
   text-decoration: underline;
-  color: #005fa3;
+  color: #213182;
 }
 
 /* 按钮容器响应式布局 */
@@ -74,16 +74,16 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 .teach-publications {
-  background-color: #eaf4ff;
-  border-left: 6px solid #0077cc;
+  background-color: #eceefd;
+  border-left: 6px solid #293da3;
 }
 .teach-research {
-  background-color: #e6f7ec;
-  border-left: 6px solid #2e8b57;
+  background-color: #e0e4fd;
+  border-left: 6px solid #2e678b;
 }
 .teach-teaching {
-  background-color: #fff3e0;
-  border-left: 6px solid #f57c00;
+  background-color: #fce3e9;
+  border-left: 6px solid #d34b22;
 }
 .teach-card-title {
   font-weight: 700;
@@ -117,7 +117,7 @@ a:hover {
 }
 .author__urls a {
   font-size: 1rem;
-  color: #0077cc;
+  color: #293da3;
 }
 .author__avatar img {
   border-radius: 50%;

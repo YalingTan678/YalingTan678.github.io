@@ -14,15 +14,15 @@ layout: compress
       *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
       :root {
-        --color-primary: #2a7ae2;
-        --color-accent: #e05a2b;
-        --color-heading: #1a1a2e;
+        --color-primary: #3d56cf;
+        --color-accent: #dd572e;
+        --color-heading: #1f1a2e;
         --color-text: #4a5568;
         --color-text-light: #718096;
         --color-bg: #ffffff;
         --color-bg-soft: #f8fafc;
-        --color-border: #e8edf5;
-        --color-card-shadow: rgba(15, 23, 42, 0.04);
+        --color-border: #e0e4fd;
+        --color-card-shadow: rgba(15, 19, 42, 0.04);
         --font-stack: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
         --radius: 16px;
         --sidebar-width: 260px;
@@ -55,13 +55,13 @@ layout: compress
       .lt-nav {
         position: sticky; top: 0; z-index: 100;
         background:
-          radial-gradient(circle at var(--m1) 20%, #241D9Aee 0%, transparent 40%),
-          radial-gradient(circle at var(--m2) 80%, #F75092dd 0%, transparent 45%),
-          radial-gradient(ellipse at var(--m3) 50%, #9F50D3cc 0%, transparent 50%),
-          radial-gradient(circle at var(--m4) 70%, #F75092bb 0%, transparent 35%),
-          radial-gradient(ellipse at var(--m5) 30%, #241D9Abb 0%, transparent 40%),
-          radial-gradient(circle at 50% 50%, #9F50D3aa 0%, transparent 60%),
-          linear-gradient(120deg, #241D9A, #9F50D3, #F75092, #E0EAFF, #9F50D3, #241D9A);
+          radial-gradient(circle at var(--m1) 20%, #4a5bc4ee 0%, transparent 40%),
+          radial-gradient(circle at var(--m2) 80%, #b08fe0dd 0%, transparent 45%),
+          radial-gradient(ellipse at var(--m3) 50%, #6f82e0cc 0%, transparent 50%),
+          radial-gradient(circle at var(--m4) 70%, #b08fe0bb 0%, transparent 35%),
+          radial-gradient(ellipse at var(--m5) 30%, #4a5bc4bb 0%, transparent 40%),
+          radial-gradient(circle at 50% 50%, #6f82e0aa 0%, transparent 60%),
+          linear-gradient(120deg, #4a5bc4, #6f82e0, #b08fe0, #fbdde4, #6f82e0, #4a5bc4);
         animation: meshFlow 15s ease-in-out infinite;
         border-bottom: none;
         padding: 0 3rem;
@@ -121,7 +121,7 @@ layout: compress
           display: none;
           position: absolute;
           top: 60px; left: 0; right: 0;
-          background: linear-gradient(135deg, #B68AD2, #9E48A6);
+          background: linear-gradient(135deg, #8f83dd, #5f71d6);
           backdrop-filter: blur(12px);
           flex-direction: column;
           padding: 1rem 2rem;
@@ -249,9 +249,9 @@ layout: compress
         inset: 4% 6%;
         pointer-events: none;
         background:
-          radial-gradient(ellipse 46% 52% at 30% 42%, rgba(247, 80, 146, 0.10), transparent 70%),
-          radial-gradient(ellipse 40% 46% at 72% 55%, rgba(159, 80, 211, 0.09), transparent 70%),
-          radial-gradient(ellipse 52% 40% at 52% 78%, rgba(255, 193, 7, 0.07), transparent 72%);
+          radial-gradient(ellipse 46% 52% at 30% 42%, rgba(176, 143, 224, 0.10), transparent 70%),
+          radial-gradient(ellipse 40% 46% at 72% 55%, rgba(111, 130, 224, 0.09), transparent 70%),
+          radial-gradient(ellipse 52% 40% at 52% 78%, rgba(220, 83, 42, 0.07), transparent 72%);
         filter: blur(14px);
       }
       .lt-hero-art img {
@@ -310,10 +310,10 @@ layout: compress
         letter-spacing: 0.04em;
         margin-top: 0.2rem;
       }
-      .lt-hero-art__caption .star { color: #FFC107; margin: 0 0.45rem; }
-      .lt-hero-art__caption em { font-style: italic; color: #C2185B; }
+      .lt-hero-art__caption .star { color: #dc532a; margin: 0 0.45rem; }
+      .lt-hero-art__caption em { font-style: italic; color: #b1244a; }
       .lt-life { margin-top: 0; }
-      .lt-hl { background: linear-gradient(transparent 60%, #fde68a 60%); }
+      .lt-hl { background: linear-gradient(transparent 60%, #fbd3de 60%); }
       .lt-stk { display: inline-block; height: 2.6em; width: auto; vertical-align: middle; margin: -.6em .1em -.4em; transform: rotate(-8deg); filter: drop-shadow(0 2px 3px rgba(0,0,0,.22)); transition: transform .25s; }
       .lt-stk:nth-of-type(even) { transform: rotate(7deg); }
       .lt-stk.lt-flat { transform: rotate(-2deg); }
@@ -403,22 +403,22 @@ layout: compress
         font-size: 0.72rem;
         padding: 0.2rem 0.55rem;
         border-radius: 6px;
-        background: rgba(42,122,226,0.08);
+        background: rgba(61, 86, 207,0.08);
         color: var(--color-primary);
         font-weight: 500;
         transition: transform 0.2s, box-shadow 0.2s;
       }
       .lt-blob__tag:hover {
         transform: translateY(-2px);
-        box-shadow: 0 3px 8px rgba(42,122,226,0.12);
+        box-shadow: 0 3px 8px rgba(61, 86, 207,0.12);
       }
 
       @media (max-width: 600px) { .lt-blobs { grid-template-columns: 1fr; } }
 
       /* Blob icon colors */
-      .lt-blob--idle .lt-blob__icon { background: #eef4ff; color: #3b82f6; }
-      .lt-blob--equity .lt-blob__icon { background: #fef3e2; color: #f59e0b; }
-      .lt-blob--ai .lt-blob__icon { background: #f0fdf4; color: #22c55e; }
+      .lt-blob--idle .lt-blob__icon { background: #eff1fe; color: #5b70d6; }
+      .lt-blob--equity .lt-blob__icon { background: #fce4ea; color: #db4f25; }
+      .lt-blob--ai .lt-blob__icon { background: #eff1fe; color: #3a81ad; }
 
       /* ========== METHODOLOGY CARDS ========== */
       .lt-methods {
@@ -448,7 +448,7 @@ layout: compress
       /* ========== NEWS TICKER + LIST ========== */
       .lt-news-ticker {
         overflow: hidden; border-radius: 14px;
-        background: linear-gradient(135deg, var(--color-bg-soft), #f0f4ff);
+        background: linear-gradient(135deg, var(--color-bg-soft), #f1f3fe);
         padding: 1.2rem 0;
         position: relative;
         margin-bottom: 1.5rem;
@@ -499,11 +499,11 @@ layout: compress
         justify-content: center;
         font-size: 0.85rem;
       }
-      .lt-news__badge--paper { background: #eef4ff; }
-      .lt-news__badge--talk { background: #fef3e2; }
-      .lt-news__badge--award { background: #fdf2f8; }
-      .lt-news__badge--service { background: #f0fdf4; }
-      .lt-news__badge--cert { background: #f5f3ff; }
+      .lt-news__badge--paper { background: #eff1fe; }
+      .lt-news__badge--talk { background: #fce4ea; }
+      .lt-news__badge--award { background: #fdf2f4; }
+      .lt-news__badge--service { background: #eff1fe; }
+      .lt-news__badge--cert { background: #f4f5fe; }
 
       .lt-news__body { flex: 1; min-width: 0; }
       .lt-news__date {
@@ -587,8 +587,8 @@ layout: compress
         flex-shrink: 0;
         width: 32px; height: 32px;
         border-radius: 8px;
-        background: #fdf2f8;
-        color: #ec4899;
+        background: #fdf2f4;
+        color: #dc5277;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -710,7 +710,7 @@ layout: compress
           <li><a href="{{ site.author.orcid }}"><i class="ai ai-orcid" style="color:#a6ce39"></i> ORCID</a></li>
           <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin" style="color:#0a66c2"></i> LinkedIn</a></li>
           <li><a href="{{ site.author.researchgate }}"><i class="fab fa-researchgate" style="color:#00d0af"></i> ResearchGate</a></li>
-          <li><a href="https://purdue.app.box.com/file/2442740392541" target="_blank" rel="noopener"><i class="fas fa-file-alt" style="color:#8b5cf6"></i> CV</a></li>
+          <li><a href="https://purdue.app.box.com/file/2442740392541" target="_blank" rel="noopener"><i class="fas fa-file-alt" style="color:#5064cf"></i> CV</a></li>
         </ul>
       </aside>
 
@@ -719,7 +719,7 @@ layout: compress
         <!-- TYPEWRITER -->
         <div class="lt-typewriter">
           <p class="lt-typewriter__text">
-            I am a second-year Ph.D. student in <a href="https://education.purdue.edu/program/learning-design-and-technology-phd/" style="color:#2563eb;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(37,99,235,.15)">Learning Design and Technology</a> at <a href="https://www.purdue.edu/" style="color:#2563eb;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(37,99,235,.15)">Purdue University</a>, advised by <a href="https://education.purdue.edu/about/directory/victoria-lowell/" style="color:#2563eb;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(37,99,235,.15)">Dr. Victoria Lowell</a>. I also serve as a Graduate Teaching Assistant at the <a href="https://honors.purdue.edu/" style="color:#2563eb;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(37,99,235,.15)">John Martinson Honors College</a>, where I support HONR 19901 (Honors First Year Experience) and lead its assessment and course improvement work. My research explores how emerging technologies extend learning beyond the classroom. I focus on <span class="lt-hl">human-AI interaction in education</span>: how learners work with GenAI in language and STEM learning, from informal digital learning (IDLE) to the design of AI tutors and authentic, learner-driven learning experiences grounded in real-world use. As a second-year doctoral student, I am just getting started, and I move fast.
+            I am a second-year Ph.D. student in <a href="https://education.purdue.edu/program/learning-design-and-technology-phd/" style="color:#4158cf;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(65, 88, 207,.15)">Learning Design and Technology</a> at <a href="https://www.purdue.edu/" style="color:#4158cf;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(65, 88, 207,.15)">Purdue University</a>, advised by <a href="https://education.purdue.edu/about/directory/victoria-lowell/" style="color:#4158cf;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(65, 88, 207,.15)">Dr. Victoria Lowell</a>. I also serve as a Graduate Teaching Assistant at the <a href="https://honors.purdue.edu/" style="color:#4158cf;text-decoration:none;font-weight:500;border-bottom:1px solid rgba(65, 88, 207,.15)">John Martinson Honors College</a>, where I support HONR 19901 (Honors First Year Experience) and lead its assessment and course improvement work. My research explores how emerging technologies extend learning beyond the classroom. I focus on <span class="lt-hl">human-AI interaction in education</span>: how learners work with GenAI in language and STEM learning, from informal digital learning (IDLE) to the design of AI tutors and authentic, learner-driven learning experiences grounded in real-world use. As a second-year doctoral student, I am just getting started, and I move fast.
           </p>
         </div>
 

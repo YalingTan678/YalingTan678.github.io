@@ -9,9 +9,9 @@ author_profile: true
   .talk-page { font-size: 0.95rem; line-height: 1.75; }
   .talk-page h2 {
     font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: #2a7ae2;
+    text-transform: uppercase; color: #3d56cf;
     margin-top: 2.2rem; margin-bottom: 1rem;
-    padding-bottom: 0.4rem; border-bottom: 2px solid #eef4ff;
+    padding-bottom: 0.4rem; border-bottom: 2px solid #eff1fe;
   }
   .talk-meta {
     display: flex; flex-wrap: wrap; gap: 1.5rem;
@@ -20,9 +20,9 @@ author_profile: true
     padding: 1rem 1.4rem;
     background: #f8fafc;
     border-radius: 12px;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e0e4fd;
   }
-  .talk-meta strong { color: #1a1a2e; }
+  .talk-meta strong { color: #1f1a2e; }
   .talk-speakers {
     display: flex; flex-wrap: wrap; gap: 1rem;
     margin: 1rem 0 2rem;
@@ -30,10 +30,10 @@ author_profile: true
   .talk-speaker {
     display: flex; align-items: center; gap: 0.6rem;
     padding: 0.5rem 1rem;
-    background: #f0f4ff;
+    background: #f1f3fe;
     border-radius: 10px;
     font-size: 0.85rem;
-    color: #2d3748;
+    color: #2d3248;
   }
   .talk-desc {
     color: #4a5568;
@@ -79,16 +79,16 @@ The lecture engaged doctoral students in critical discussions about the promises
 
 <h2>Presentation Slides (31 slides)</h2>
 
-<div id="slide-viewer" style="position:relative;max-width:100%;background:#0f172a;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,0.15)">
+<div id="slide-viewer" style="position:relative;max-width:100%;background:#0f132a;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,0.15)">
   <div style="position:relative;overflow:hidden">
     <img id="slide-img" src="/images/teaching/edci612-slides/slide-01.jpg" alt="Slide 1 of 31" style="width:100%;display:block;transition:opacity 0.3s">
   </div>
-  <div style="display:flex;align-items:center;justify-content:space-between;padding:0.6rem 1rem;background:#1e293b">
-    <button onclick="prevSlide()" style="border:none;background:#334155;color:#e2e8f0;width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='#475569'" onmouseout="this.style.background='#334155'">&#9664;</button>
-    <span id="slide-counter" style="color:#94a3b8;font-size:0.8rem;font-weight:600">1 / 31</span>
-    <button onclick="nextSlide()" style="border:none;background:#334155;color:#e2e8f0;width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='#475569'" onmouseout="this.style.background='#334155'">&#9654;</button>
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:0.6rem 1rem;background:#1e233b">
+    <button onclick="prevSlide()" style="border:none;background:#333955;color:#e2e4f0;width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='#475569'" onmouseout="this.style.background='#333955'">&#9664;</button>
+    <span id="slide-counter" style="color:#949ab8;font-size:0.8rem;font-weight:600">1 / 31</span>
+    <button onclick="nextSlide()" style="border:none;background:#333955;color:#e2e4f0;width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='#475569'" onmouseout="this.style.background='#333955'">&#9654;</button>
   </div>
-  <div style="display:flex;gap:3px;padding:0 1rem 0.6rem;background:#1e293b;overflow-x:auto">
+  <div style="display:flex;gap:3px;padding:0 1rem 0.6rem;background:#1e233b;overflow-x:auto">
     <div id="slide-dots" style="display:flex;gap:3px;margin:0 auto"></div>
   </div>
 </div>
@@ -101,7 +101,7 @@ The lecture engaged doctoral students in critical discussions about the promises
   var dotsC = document.getElementById('slide-dots');
   for(var i=1;i<=total;i++){
     var d=document.createElement('button');
-    d.style.cssText='width:8px;height:8px;border-radius:50%;border:none;padding:0;cursor:pointer;transition:all 0.2s;'+(i===1?'background:#60a5fa;transform:scale(1.3)':'background:#475569');
+    d.style.cssText='width:8px;height:8px;border-radius:50%;border:none;padding:0;cursor:pointer;transition:all 0.2s;'+(i===1?'background:#7c8cde;transform:scale(1.3)':'background:#475569');
     d.dataset.i=i;
     d.onclick=function(){goTo(parseInt(this.dataset.i))};
     dotsC.appendChild(d);
@@ -118,7 +118,7 @@ The lecture engaged doctoral students in critical discussions about the promises
     counter.textContent=n+' / '+total;
     var dots=dotsC.children;
     for(var j=0;j<dots.length;j++){
-      dots[j].style.background=j===n-1?'#60a5fa':'#475569';
+      dots[j].style.background=j===n-1?'#7c8cde':'#475569';
       dots[j].style.transform=j===n-1?'scale(1.3)':'scale(1)';
     }
   }

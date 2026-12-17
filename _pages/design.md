@@ -9,9 +9,9 @@ author_profile: true
   .design-content { font-size: 0.95rem; line-height: 1.75; }
   .design-content h2 {
     font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: #2a7ae2;
+    text-transform: uppercase; color: #3d56cf;
     margin-top: 2.2rem; margin-bottom: 1rem;
-    padding-bottom: 0.4rem; border-bottom: 2px solid #eef4ff;
+    padding-bottom: 0.4rem; border-bottom: 2px solid #eff1fe;
   }
   .design-content .philosophy {
     position: relative;
@@ -22,14 +22,14 @@ author_profile: true
     border-radius: 14px;
     line-height: 1.75;
     font-size: 0.92rem;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #e2e4f0;
     overflow: hidden;
     cursor: default;
     transition: box-shadow .4s, border-color .4s;
   }
   .design-content .philosophy:hover {
-    box-shadow: 0 4px 24px rgba(99,102,241,.1);
-    border-color: rgba(139,92,246,.2);
+    box-shadow: 0 4px 24px rgba(148, 122, 218,.1);
+    border-color: rgba(147, 121, 217,.2);
   }
   .design-content .philosophy::before {
     content: "\201C";
@@ -37,7 +37,7 @@ author_profile: true
     top: -0.1rem; left: 0.8rem;
     font-size: 3.5rem;
     font-family: Georgia, serif;
-    color: rgba(139,92,246,.12);
+    color: rgba(147, 121, 217,.12);
     line-height: 1;
   }
   .design-content .philosophy::after {
@@ -45,7 +45,7 @@ author_profile: true
     position: absolute;
     bottom: 0; left: 0; right: 0;
     height: 3px;
-    background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899, #f59e0b);
+    background: linear-gradient(90deg, #947ada, #9379d9, #dc5277, #db4f25);
     border-radius: 0 0 14px 14px;
     opacity: 0;
     transition: opacity .4s;
@@ -65,7 +65,7 @@ author_profile: true
   .design-card {
     display: flex;
     flex-direction: column;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e0e4fd;
     border-radius: 14px;
     background: #fff;
     overflow: hidden;
@@ -76,8 +76,8 @@ author_profile: true
   }
   .design-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
-    border-color: #2a7ae2;
+    box-shadow: 0 12px 32px rgba(15, 19, 42, 0.08);
+    border-color: #3d56cf;
     color: inherit;
     text-decoration: none;
   }
@@ -86,7 +86,7 @@ author_profile: true
     width: 100%;
     height: 200px;
     overflow: hidden;
-    background: linear-gradient(135deg, #eef4ff, #f8fafc);
+    background: linear-gradient(135deg, #eff1fe, #f8fafc);
   }
   .design-card__img img {
     width: 100%;
@@ -102,7 +102,7 @@ author_profile: true
     align-items: center;
     justify-content: center;
     font-size: 2.5rem;
-    color: #94a3b8;
+    color: #949ab8;
   }
 
   .design-card__body {
@@ -114,7 +114,7 @@ author_profile: true
   .design-card__title {
     font-weight: 650;
     font-size: 0.95rem;
-    color: #1a1a2e;
+    color: #1f1a2e;
     line-height: 1.4;
     margin-bottom: 0.2rem;
   }
@@ -133,12 +133,12 @@ author_profile: true
     letter-spacing: 0.03em;
     white-space: nowrap;
   }
-  .design-tag--figma    { background: #fce7f3; color: #be185d; }
-  .design-tag--canva    { background: #dbeafe; color: #2563eb; }
-  .design-tag--video    { background: #ede9fe; color: #7c3aed; }
-  .design-tag--web      { background: #d1fae5; color: #059669; }
-  .design-tag--print    { background: #fef3c7; color: #d97706; }
-  .design-tag--branding { background: #fee2e2; color: #dc2626; }
+  .design-tag--figma    { background: #fce7ec; color: #ae2449; }
+  .design-tag--canva    { background: #e1e5f8; color: #4158cf; }
+  .design-tag--video    { background: #eaecfd; color: #7757d0; }
+  .design-tag--web      { background: #d9e8f2; color: #275774; }
+  .design-tag--print    { background: #f7d8ce; color: #c0451f; }
+  .design-tag--branding { background: #fce4ea; color: #dc5126; }
 
   .design-card__desc {
     font-size: 0.84rem;
@@ -151,7 +151,7 @@ author_profile: true
     align-items: center;
     gap: 0.3rem;
     font-size: 0.78rem;
-    color: #2a7ae2;
+    color: #3d56cf;
     margin-top: 0.6rem;
     font-weight: 500;
   }
@@ -162,7 +162,7 @@ author_profile: true
     gap: 1.2rem;
     padding: 1rem 1.1rem;
     margin-bottom: 1rem;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e0e4fd;
     border-radius: 14px;
     background: #fff;
     align-items: center;
@@ -170,8 +170,8 @@ author_profile: true
   }
   .featured-project:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-    border-color: #2a7ae2;
+    box-shadow: 0 8px 24px rgba(15, 19, 42, 0.06);
+    border-color: #3d56cf;
   }
   .featured-project__video {
     position: relative;
@@ -205,12 +205,12 @@ author_profile: true
   /* ===== Alt Featured Project ===== */
   .featured-project--dark {
     background: #fff;
-    border-color: #e8edf5;
+    border-color: #e0e4fd;
     text-decoration: none;
     color: inherit;
   }
   .featured-project--dark:hover {
-    border-color: #2a7ae2;
+    border-color: #3d56cf;
     color: inherit;
     text-decoration: none;
   }
@@ -279,7 +279,7 @@ author_profile: true
     width: 0; height: 0;
     border-style: solid;
     border-width: 8px 0 8px 14px;
-    border-color: transparent transparent transparent #2a7ae2;
+    border-color: transparent transparent transparent #3d56cf;
     margin-left: 3px;
   }
 
@@ -305,11 +305,11 @@ author_profile: true
     height: 6px;
   }
   .newsletter-row::-webkit-scrollbar-track {
-    background: #f1f5f9;
+    background: #eceffd;
     border-radius: 3px;
   }
   .newsletter-row::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
+    background: #cbcfe1;
     border-radius: 3px;
   }
 
@@ -319,7 +319,7 @@ author_profile: true
     height: 232px;
     border-radius: 12px;
     overflow: hidden;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e0e4fd;
     background: #fff;
     position: relative;
     cursor: pointer;
@@ -327,8 +327,8 @@ author_profile: true
     transition: box-shadow 0.3s, border-color 0.3s;
   }
   .nl-scroll-card:hover {
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
-    border-color: #2a7ae2;
+    box-shadow: 0 8px 24px rgba(15, 19, 42, 0.08);
+    border-color: #3d56cf;
   }
   .nl-scroll-card img {
     width: 100%;
@@ -408,7 +408,7 @@ author_profile: true
     object-fit: cover;
     display: block;
     border-radius: 14px;
-    border: 1px solid #e8edf5;
+    border: 1px solid #e0e4fd;
     transition: box-shadow 0.3s, border-color 0.3s;
   }
   .app-shot__cap {
@@ -471,7 +471,7 @@ I believe great design serves learning. Whether it's a course interface, a confe
     <div class="design-card__title" style="font-size:0.95rem;">AI Experience Readiness &middot; Key Lime Interactive &times; Purdue UXD Experience Studio</div>
     <div class="design-card__tags" style="margin-top:0.3rem;">
       <span class="design-tag design-tag--web">UX Research</span>
-      <span class="design-tag" style="background:#ecfccb;color:#4d7c0f;">Responsible AI</span>
+      <span class="design-tag" style="background:#d6e7f1;color:#234e68;">Responsible AI</span>
     </div>
     <div class="design-card__desc" style="margin-top:0.4rem;font-size:0.8rem;line-height:1.55;">
       Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team designed an interactive post-assessment report that helps executives understand their organization&rsquo;s AI maturity stage, score, and next steps. The work moved from a literature review and comparative analysis through low-fidelity wireframes, comparative concept testing, and concept testing with the sponsor&rsquo;s leadership to mid-fidelity and high-fidelity prototypes.
@@ -511,7 +511,7 @@ I believe great design serves learning. Whether it's a course interface, a confe
     <div class="design-card__title" style="font-size:0.95rem;">Interview Prep Skills</div>
     <div class="design-card__tags" style="margin-top:0.3rem;">
       <span class="design-tag design-tag--web">Web</span>
-      <span class="design-tag" style="background:#ede9fe;color:#7c3aed;">Agent Skills</span>
+      <span class="design-tag" style="background:#eaecfd;color:#7757d0;">Agent Skills</span>
     </div>
     <div class="design-card__desc" style="margin-top:0.4rem;font-size:0.8rem;line-height:1.55;">
       A systematic, framework-driven interview preparation system for university students, built as an Agent Skills suite of 11 interactive skills covering the full interview lifecycle, from decoding job descriptions and tailoring resumes to mock interviews and follow-ups.
