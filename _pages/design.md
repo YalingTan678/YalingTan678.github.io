@@ -194,6 +194,21 @@ author_profile: true
     transform: scale(1.05);
     opacity: 1;
   }
+  /* Card whose image fills the left side edge to edge */
+  .featured-project--bleed { padding: 0; align-items: stretch; overflow: hidden; gap: 0; }
+  .featured-project--bleed .featured-project__video { width: 56%; aspect-ratio: auto; min-height: 220px; border-radius: 0; background: #fff; }
+  .featured-project--bleed .featured-project__video img { position: absolute; inset: 0; object-fit: contain; object-position: center; opacity: 1; }
+  .featured-project--bleed .featured-project__info { padding: 1rem 1.2rem; align-self: center; }
+  .featured-project--bleed:hover .featured-project__video img { transform: scale(1.02); } /* gentler zoom so the banner text stays in view */
+  /* Links as macaron pill buttons, colors from the site palette */
+  .featured-project--bleed .design-card__link { display: inline-block; padding: 5px 13px; border-radius: 999px; color: var(--ink); font-size: .78rem; font-weight: 500; text-decoration: none; transition: transform .2s, filter .2s; }
+  .featured-project--bleed .design-card__link:hover { transform: translateY(-1px); filter: saturate(1.4); }
+  .featured-project--bleed .design-card__link:nth-child(5n+1) { background: var(--t-teal); }
+  .featured-project--bleed .design-card__link:nth-child(5n+2) { background: var(--t-pink); }
+  .featured-project--bleed .design-card__link:nth-child(5n+3) { background: var(--t-apricot); }
+  .featured-project--bleed .design-card__link:nth-child(5n+4) { background: var(--t-lilac); }
+  .featured-project--bleed .design-card__link:nth-child(5n+5) { background: var(--t-green); }
+  @media (max-width: 768px) { .featured-project--bleed .featured-project__video { width: 100%; aspect-ratio: 1400 / 613; min-height: 0; } }
   .featured-project__info {
     flex: 1;
     min-width: 0;
@@ -463,9 +478,9 @@ I believe great design serves learning. Whether it's a course interface, a confe
 <h2>Featured Projects</h2>
 
 <!-- KLI x Purdue UXD Experience Studio (Fall 2026) -->
-<div class="featured-project">
-  <div class="featured-project__video" onclick="openLightbox('/images/design/kli-exstudio.jpg')">
-    <img src="/images/design/kli-exstudio.jpg" alt="Key Lime Interactive team, Purdue UXD Experience Studio, Fall 2026" style="object-fit:cover;object-position:center 30%;">
+<div class="featured-project featured-project--bleed">
+  <div class="featured-project__video" onclick="openLightbox('/images/design/kli-studio-banner.jpg')">
+    <img src="/images/design/kli-studio-banner.jpg" alt="Designing for AI Readiness: Key Lime Interactive team, Purdue UXD Experience Studio, Fall 2026">
   </div>
   <div class="featured-project__info">
     <div class="design-card__title" style="font-size:0.95rem;">AI Experience Readiness &middot; Key Lime Interactive &times; Purdue UXD Experience Studio</div>
@@ -476,11 +491,30 @@ I believe great design serves learning. Whether it's a course interface, a confe
     <div class="design-card__desc" style="margin-top:0.4rem;font-size:0.8rem;line-height:1.55;">
       Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team designed an interactive post-assessment report that helps executives understand their organization&rsquo;s AI maturity stage, score, and next steps. The work moved from a literature review and comparative analysis through low-fidelity wireframes, comparative concept testing, and concept testing with the sponsor&rsquo;s leadership to mid-fidelity and high-fidelity prototypes.
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;margin-top:0.6rem;">
+    <div style="display:flex;flex-wrap:wrap;gap:0.45rem 0.5rem;margin-top:0.6rem;">
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://engineering.purdue.edu/ExStudio/teams-history/teams-fa26/','_blank')">Experience Studio Fall 2026 teams &rarr;</span>
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://www.linkedin.com/feed/update/urn:li:ugcPost:7526714501593972736/','_blank')">LinkedIn post &rarr;</span>
+    <span class="design-card__link" style="margin-top:0;" onclick="window.open('/files/design/KLI_Final_Presentation_Team.pdf','_blank')">Final presentation (team, PDF) &rarr;</span>
+    <span class="design-card__link" style="margin-top:0;" onclick="window.open('/files/design/KLI_Team_Documentation.pdf','_blank')">Documentation (team, PDF) &rarr;</span>
+    <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://www.figma.com/proto/xKYq3oimlCP4c212H4EdNv/-HANDOFF--Purdue-UX-x-KLI-Design?node-id=718-330&amp;p=f&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=718%3A330&amp;page-id=366%3A2','_blank')">Figma prototype &rarr;</span>
     </div>
   </div>
+</div>
+<style>
+  .kli-slides { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: -.4rem 0 1.6rem; }
+  .kli-slide { margin: 0; cursor: zoom-in; }
+  .kli-slides .kli-slide img { display: block; margin: 0; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; border: 1px solid rgba(0,0,0,.08); transition: transform .2s, box-shadow .2s; }
+  .kli-slide:hover img { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+  .kli-slides .kli-slide figcaption { font-family: inherit; font-size: .74rem; color: #555; margin: .35rem 0 0; padding: 0; text-align: left; }
+  @media (max-width: 700px) { .kli-slides { grid-template-columns: repeat(2, 1fr); } }
+</style>
+<div class="kli-slides">
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide1.jpg')"><img src="/images/design/kli/slide1.jpg" alt="Final presentation slide: About Key Lime Interactive" loading="lazy"><figcaption>About Key Lime Interactive</figcaption></figure>
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide2.jpg')"><img src="/images/design/kli/slide2.jpg" alt="Final presentation slide: Low-fidelity variants" loading="lazy"><figcaption>Low-fidelity variants</figcaption></figure>
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide3.jpg')"><img src="/images/design/kli/slide3.jpg" alt="Final presentation slide: Mid-fidelity prototype" loading="lazy"><figcaption>Mid-fidelity prototype</figcaption></figure>
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide4.jpg')"><img src="/images/design/kli/slide4.jpg" alt="Final presentation slide: Design decision 1: make the score interpretable" loading="lazy"><figcaption>Design decision 1: make the score interpretable</figcaption></figure>
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide5.jpg')"><img src="/images/design/kli/slide5.jpg" alt="Final presentation slide: Design decision 2: explain evidence confidence" loading="lazy"><figcaption>Design decision 2: explain evidence confidence</figcaption></figure>
+  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide6.jpg')"><img src="/images/design/kli/slide6.jpg" alt="Final presentation slide: Design decision 3: make the first action easy to start" loading="lazy"><figcaption>Design decision 3: make the first action easy to start</figcaption></figure>
 </div>
 
 <!-- Purdue Libraries RA Video Series -->
