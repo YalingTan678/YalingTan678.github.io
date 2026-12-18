@@ -150,9 +150,15 @@ author_profile: true
 <!-- ========== RESEARCH MAP ========== -->
 <section style="margin:2.2rem 0 1rem">
   <div class="strand-hero">
-    <p class="strand-hero__t">Educators define learning</p>
+    <p class="strand-hero__t">Educators define learni<span class="strand-hero__a">ng</span></p>
     <p class="strand-hero__s">for people and for machines.</p>
   </div>
+  <script>
+  // Start the subtitle under the "ing" of the headline, whatever the font size.
+  (function(){ var h=document.currentScript.previousElementSibling, a=h.querySelector('.strand-hero__a'), s=h.querySelector('.strand-hero__s');
+    function place(){ s.style.paddingLeft=(a.getBoundingClientRect().left-h.getBoundingClientRect().left)+'px'; }
+    place(); addEventListener('resize',place); if(document.fonts) document.fonts.ready.then(place); })();
+  </script>
 
   <div style="display:flex;justify-content:center;gap:0.4rem;margin-bottom:1.2rem;flex-wrap:wrap">
     <button class="rdr-fb rdr-fb--on" data-filter="all">All</button>
@@ -161,7 +167,7 @@ author_profile: true
   </div>
 
 
-  <div id="rmap" style="max-width:980px;margin:0 auto">
+  <div id="rmap" style="max-width:820px;margin:0 auto">
     <div id="rmap-box" aria-live="polite"></div>
     <div class="rmap-stage">
     <canvas id="rmap-crayon" aria-hidden="true"></canvas>
@@ -193,7 +199,7 @@ author_profile: true
   .rdr-fb--on{background:#1e293b;color:#fff;border-color:#1e293b;box-shadow:0 2px 8px rgba(30,41,59,.3)}
   @media(max-width:640px){.rdr-fb{font-size:.72rem;padding:.25rem .65rem}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-  #rmap-box{--c:#1e1b4b;position:relative;max-width:600px;min-height:128px;margin:0 auto 22px;padding:.9rem 1.2rem 1rem;border:1.2px solid color-mix(in srgb,var(--c) 30%,#fff);border-radius:16px;background:#fff;text-align:center;box-sizing:border-box;box-shadow:0 3px 14px rgba(30,27,75,.08);transition:border-color .3s}
+  #rmap-box{--c:#1e1b4b;position:relative;max-width:520px;min-height:128px;margin:0 auto 22px;padding:.9rem 1.2rem 1rem;border:1.2px solid color-mix(in srgb,var(--c) 30%,#fff);border-radius:16px;background:#fff;text-align:center;box-sizing:border-box;box-shadow:0 3px 14px rgba(30,27,75,.08);transition:border-color .3s}
   #rmap-box::after{content:"";position:absolute;left:50%;bottom:-8.5px;width:14px;height:14px;background:#fff;border-right:1.2px solid color-mix(in srgb,var(--c) 30%,#fff);border-bottom:1.2px solid color-mix(in srgb,var(--c) 30%,#fff);transform:translateX(-50%) rotate(45deg);transition:border-color .3s}
   #rmap-box.rmap-tall{min-height:208px;display:flex;flex-direction:column;justify-content:center;align-items:center}
   .rmap-kick{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
