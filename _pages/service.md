@@ -358,7 +358,7 @@ My service philosophy is to strengthen academic communities through reliable and
   </div>
 </div>
 <script>
-// ponytail: sums read from the visible amount tags, so new rows count automatically
+/* ponytail: sums read from the visible amount tags, so new rows count automatically */
 document.addEventListener('DOMContentLoaded',function(){
   var items=[].slice.call(document.querySelectorAll('.award-item[data-cat]')), sum={}, tot=0, cnt={};
   items.forEach(function(it){

@@ -150,15 +150,8 @@ author_profile: true
 <!-- ========== RESEARCH MAP ========== -->
 <section style="margin:2.2rem 0 1rem">
   <div class="strand-hero">
-    <p class="strand-hero__t">Educators define learni<span class="strand-hero__a">ng</span></p>
-    <p class="strand-hero__s">for people and for machines.</p>
+    <p class="strand-hero__t">Educators define learni<span class="strand-hero__a">ng<span class="strand-hero__s"> for people and for machines.</span></span></p>
   </div>
-  <script>
-  // Start the subtitle under the "ing" of the headline, whatever the font size.
-  (function(){ var h=document.currentScript.previousElementSibling, a=h.querySelector('.strand-hero__a'), s=h.querySelector('.strand-hero__s');
-    function place(){ s.style.paddingLeft=(a.getBoundingClientRect().left-h.getBoundingClientRect().left)+'px'; }
-    place(); addEventListener('resize',place); if(document.fonts) document.fonts.ready.then(place); })();
-  </script>
 
   <div style="display:flex;justify-content:center;gap:0.4rem;margin-bottom:1.2rem;flex-wrap:wrap">
     <button class="rdr-fb rdr-fb--on" data-filter="all">All</button>
@@ -1042,13 +1035,13 @@ author_profile: true
 <g class="cf-card" style="--d:0.72s"><text x="814" y="323" class="cf-num" fill="#6684B0">14</text><text x="848" y="311" class="cf-l">Evidence quality</text><text x="848" y="324" class="cf-s">and review method</text></g>
 </svg>
     <script>
-// Dot field: starts when scrolled into view (CSS does the motion).
+/* Dot field: starts when scrolled into view (CSS does the motion). */
 document.addEventListener('DOMContentLoaded',function(){
   var m=document.querySelector('.cit-field'); if(!m||!window.IntersectionObserver) return;
   m.classList.add('cf-wait');
   var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ io.disconnect(); m.classList.remove('cf-wait'); m.classList.add('cf-go'); } },{threshold:.3});
   io.observe(m);
-  // Hover card: title, year and venue of the citing work, shown at once instead of the slow native tooltip.
+  /* Hover card: title, year and venue of the citing work, shown at once instead of the slow native tooltip. */
   var tip=document.createElement('div'); tip.className='cf-tip'; document.body.appendChild(tip);
   [].forEach.call(m.querySelectorAll('.cf-dot'),function(d){
     var tt=d.querySelector('title'); d.dataset.tip=tt?tt.textContent:''; if(tt) tt.remove();
