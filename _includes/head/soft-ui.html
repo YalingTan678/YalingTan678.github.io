@@ -110,4 +110,48 @@
   .fund-cat span { color: var(--ink-2); font-weight: 400; }
   html body .fund-cat.fund-cat--on { background: var(--ink); color: #fff; }
   html body .fund-cat.fund-cat--on span { color: rgba(255,255,255,.75); }
+  .fund-pool__total span { display: inline-block; font-variant-numeric: tabular-nums; transition: transform 1.2s cubic-bezier(.2,.8,.2,1), opacity 1.2s; }
+  .fund-seg { transform-origin: left; transition: transform 3s cubic-bezier(.2,.8,.2,1) .2s; }
+  .fund-pool--wait .fund-pool__total span { transform: translateY(18px); opacity: 0; }
+  .fund-pool--wait .fund-seg { transform: scaleX(0); }
+
+  /* Research: citation insights */
+  .cit-ins { border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--soft-shadow); margin: 6px 0 22px; transition: background-color .2s; }
+  .cit-ins[open] { background: #FAFBFC; }
+  .cit-ins > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 14px 18px; }
+  .cit-ins > summary::-webkit-details-marker { display: none; }
+  .cit-ins__h { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .cit-ins__s { flex: 1; font-size: 13px; color: var(--ink-3); }
+  .cit-ins[open] .pub-acc__btn { transform: rotate(45deg); }
+  .cit-ins .pub-acc__btn { background: var(--t-teal); }
+  .cit-ins__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; padding: 0 18px 18px; }
+  .cit-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .cit-card__h { margin: 0 0 10px !important; font-size: 13px; font-weight: 600; color: var(--ink); }
+  html body .cit-card__src { margin: 10px 0 0 !important; font-size: 11px !important; color: var(--ink-3); line-height: 1.4; }
+  .cit-cols { display: flex; align-items: flex-end; gap: 18px; height: 150px; padding-top: 18px; }
+  .cit-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .cit-col i { width: 100%; max-width: 46px; background: var(--t-teal); border-radius: 6px 6px 2px 2px; }
+  .cit-col__v { font-size: 12px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+  .cit-col__y { font-size: 12px; color: var(--ink-3); margin-top: 6px; }
+  .cit-bars { list-style: none; margin: 0 !important; padding: 0; }
+  .cit-bars li { display: grid; grid-template-columns: 118px 1fr 26px; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); margin: 0 0 5px !important; }
+  .cit-bars i { height: 8px; border-radius: 999px; background: var(--t-lilac); }
+  .cit-bars b { font-weight: 600; color: var(--ink); text-align: right; }
+  .cit-stats { list-style: none; margin: 0 !important; padding: 0; }
+  .cit-stats li { display: flex; align-items: baseline; gap: 10px; margin: 0 0 8px !important; font-size: 13px; color: var(--ink-2); }
+  .cit-stats b { min-width: 46px; font-size: 20px; font-weight: 600; color: var(--ink); letter-spacing: -.3px; }
+  .cit-card--wide { grid-column: 1 / -1; }
+  .cit-map { width: 100%; height: auto; display: block; }
+  .cit-dot { stroke: #fff; stroke-width: 1.5; cursor: pointer; transition: r .15s; }
+  .cit-dot:hover { r: 9; }
+  .cit-map__l { font-size: 14px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+  .cit-map__n { font-weight: 400; fill: var(--ink-3); }
+  .cit-map__s { font-size: 12px; fill: var(--ink-3); text-anchor: middle; }
+  .cit-map--go .cit-dot { transition: transform 1.6s cubic-bezier(.2,.8,.2,1), opacity 1s, r .15s; }
+  .cit-map circle:not(.cit-dot) { transform-box: fill-box; transform-origin: center; transition: transform 1.4s cubic-bezier(.2,.8,.2,1), opacity 1.4s; }
+  .cit-map--wait circle:not(.cit-dot) { transform: scale(.2); opacity: 0; }
+  .cit-map text { transition: opacity 1s .9s; }
+  .cit-map--wait text { opacity: 0; }
+  .cit-map--live a { animation: citFloat 6s ease-in-out infinite; }
+  @keyframes citFloat { 0%,100% { transform: translate(0,0); } 33% { transform: translate(1.5px,-2px); } 66% { transform: translate(-1.5px,1.5px); } }
 </style>

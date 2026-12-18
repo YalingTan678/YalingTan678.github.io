@@ -366,7 +366,18 @@ document.addEventListener('DOMContentLoaded',function(){
     sum[c]=(sum[c]||0)+v; cnt[c]=(cnt[c]||0)+1; tot+=v;
   });
   var fmt=function(v){return '$'+v.toLocaleString('en-US',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});};
-  document.getElementById('fundTotal').textContent=fmt(tot);
+  var el=document.getElementById('fundTotal'), pool=document.getElementById('fundPool');
+  el.textContent=fmt(tot);
+  if(window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    el.textContent=fmt(0); pool.classList.add('fund-pool--wait');
+    var io=new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting) return; io.disconnect(); pool.classList.remove('fund-pool--wait');
+      var t0=performance.now(), D=3200;
+      (function step(now){ var p=Math.min((now-t0)/D,1), e=1-Math.pow(1-p,3);
+        el.textContent=fmt(p<1?Math.round(tot*e):tot); if(p<1) requestAnimationFrame(step); })(t0);
+    },{threshold:.9});
+    io.observe(pool);
+  }
   document.getElementById('fundBar').innerHTML=['grant','travel','schol'].map(function(c){return '<i class="fund-seg fund-seg--'+c+'" style="flex:'+(sum[c]||0)+'" title="'+fmt(sum[c]||0)+'"></i>';}).join('');
   [].forEach.call(document.querySelectorAll('.fund-cat'),function(b){
     var c=b.dataset.f;

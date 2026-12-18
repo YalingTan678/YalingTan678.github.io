@@ -572,6 +572,134 @@ author_profile: true
   <a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot; Citation: {{ site.data.scholar.citations_all }} &middot; h-index: {{ site.data.scholar.h_index_all }}
 </p>
 
+<details class="cit-ins">
+<summary><span class="cit-ins__h">Who cites my work</span><span class="cit-ins__s">Citations by year, citing countries and fields</span><span class="pub-acc__btn" aria-hidden="true"></span></summary>
+<div class="cit-ins__grid">
+  <div class="cit-card">
+    <p class="cit-card__h">Citations per year</p>
+    <div class="cit-cols"><div class="cit-col"><span class="cit-col__v">2</span><i style="height:3%"></i><span class="cit-col__y">2024</span></div><div class="cit-col"><span class="cit-col__v">37</span><i style="height:11%"></i><span class="cit-col__y">2025</span></div><div class="cit-col"><span class="cit-col__v">327</span><i style="height:100%"></i><span class="cit-col__y">2026</span></div></div>
+    <p class="cit-card__src">Source: Google Scholar, December 2026.</p>
+  </div>
+  <div class="cit-card">
+    <p class="cit-card__h">Where citing authors are based</p>
+    <ul class="cit-bars"><li><span>China</span><i style="width:100%"></i><b>61</b></li><li><span>Indonesia</span><i style="width:89%"></i><b>54</b></li><li><span>Ukraine</span><i style="width:36%"></i><b>22</b></li><li><span>Malaysia</span><i style="width:34%"></i><b>21</b></li><li><span>United States</span><i style="width:33%"></i><b>20</b></li><li><span>Uzbekistan</span><i style="width:23%"></i><b>14</b></li><li><span>T&uuml;rkiye</span><i style="width:21%"></i><b>13</b></li><li><span>Netherlands</span><i style="width:20%"></i><b>12</b></li><li><span>United Kingdom</span><i style="width:18%"></i><b>11</b></li><li><span>India</span><i style="width:18%"></i><b>11</b></li></ul>
+    <p class="cit-card__src">Citing works with at least one author in each country (top 10 of 69). Source: OpenAlex, 416 citing works, December 2026.</p>
+  </div>
+  <div class="cit-card">
+    <p class="cit-card__h">Who is citing</p>
+    <ul class="cit-stats">
+      <li><b>59%</b><span>education research</span></li>
+      <li><b>31%</b><span>language teaching and learning</span></li>
+      <li><b>74%</b><span>journal articles</span></li>
+      <li><b>17%</b><span>written in a language other than English (17 languages)</span></li>
+    </ul>
+    <p class="cit-card__src">Share of citing works by OpenAlex field and type.</p>
+  </div>
+  <div class="cit-card cit-card--wide">
+    <p class="cit-card__h">What they cite</p>
+    <svg class="cit-map" viewBox="0 0 1000 520" role="img" aria-label="Citing works grouped by what they cite">
+<circle cx="160" cy="145" r="91" fill="#C8E8E8" fill-opacity=".35" stroke="#5E9C9C" stroke-opacity=".25"/>
+<a href="https://doi.org/10.11114/jets.v15i2.9357" target="_blank" rel="noopener"><circle class="cit-dot" cx="170.6" cy="145.0" r="6" fill="#5E9C9C"><title>Multiple Intelligences in the Age of Generative AI: Rethinking Differentiation in EFL Education (2026), Journal of Education and Training Studies</title></circle></a>
+<a href="https://doi.org/10.65339/ijrci.v1.i2.52" target="_blank" rel="noopener"><circle class="cit-dot" cx="146.5" cy="157.4" r="6" fill="#5E9C9C"><title>ATA TALK Mobile Application (2026), International Journal of Research Convergence and Innovation</title></circle></a>
+<a href="https://doi.org/10.30743/46zes027" target="_blank" rel="noopener"><circle class="cit-dot" cx="162.1" cy="121.4" r="6" fill="#5E9C9C"><title>Digital Infrastructure-Based English Language Learning Design and AI for Sustainable Indonesian Cultural Heritage Preservation (2026), Proceeding of International Conference on Science and Technology UISU</title></circle></a>
+<a href="https://doi.org/10.30743/28xbc053" target="_blank" rel="noopener"><circle class="cit-dot" cx="177.1" cy="167.3" r="6" fill="#5E9C9C"><title>Designing AI-Supported Digital Infrastructure for Multimodal Visual Literacy in English Learning in North Sumatra (2026), Proceeding of International Conference on Science and Technology UISU</title></circle></a>
+<a href="https://doi.org/10.3389/fpsyg.2026.1949431" target="_blank" rel="noopener"><circle class="cit-dot" cx="128.7" cy="139.5" r="6" fill="#5E9C9C"><title>When does ChatGPT help or hinder? A scoping review of influencing factors in college EFL learners&#x27; affective and cognitive experiences (2026), Frontiers in Psychology</title></circle></a>
+<a href="https://doi.org/10.18173/2354-1075.2026-0056" target="_blank" rel="noopener"><circle class="cit-dot" cx="189.7" cy="126.1" r="6" fill="#5E9C9C"><title>STUDENTS’ PERCEPTIONS AND PRACTICES OF USING AI CHATBOTS FOR ENGLISH COMMUNICATION LEARNING IN A VIETNAMESE VOCATIONAL COLLEGE (2026), Journal of Science Educational Science</title></circle></a>
+<a href="https://doi.org/10.22161/ijels.106.16" target="_blank" rel="noopener"><circle class="cit-dot" cx="150.1" cy="181.9" r="6" fill="#5E9C9C"><title>ChatGPT as a tool for Enhancing Explanation Letter Writing Skills (2025), International Journal of English Literature and Social Sciences</title></circle></a>
+<a href="https://doi.org/10.1109/WAIE67422.2025.11381276" target="_blank" rel="noopener"><circle class="cit-dot" cx="141.1" cy="108.5" r="6" fill="#5E9C9C"><title>An Empirical Study on the Enhancement of English Writing Skills Among Art Major Students Through Artificial Intelligence Technology (2025), 2025 International Workshop on Artificial Intelligence and Education (WAIE)</title></circle></a>
+<a href="https://doi.org/10.5539/elt.v18n11p33" target="_blank" rel="noopener"><circle class="cit-dot" cx="201.1" cy="160.0" r="6" fill="#5E9C9C"><title>Exploring the Teacher–Student–AI Triad in College EFL Teaching: A Perspective of HITL Theory (2025), English Language Teaching</title></circle></a>
+<a href="https://doi.org/10.30762/asalibuna.v10i01.8042" target="_blank" rel="noopener"><circle class="cit-dot" cx="117.3" cy="162.6" r="6" fill="#5E9C9C"><title>Artificial Intelligence in Arabic Speaking Instruction for Non-Native Learners: A PRISMA-Guided Systematic Review of Comparative Evidence Gaps (2026), ASALIBUNA</title></circle></a>
+<a href="https://doi.org/10.38124/ijisrt/26nov736" target="_blank" rel="noopener"><circle class="cit-dot" cx="180.6" cy="101.0" r="6" fill="#5E9C9C"><title>Two’s Company, Three’s a Crowd? A Thematic Review of Teachers’ Roles in Traditional and AI-Mediated Language Learning (2026), International Journal of Innovative Science and Research Technology</title></circle></a>
+<a href="https://doi.org/10.24093/awej/vol17no1.23" target="_blank" rel="noopener"><circle class="cit-dot" cx="175.2" cy="193.5" r="6" fill="#5E9C9C"><title>Generative AI as a New Social Actor in ESL/EFL Context: A Critical Perspective (2026), Arab World English Journal</title></circle></a>
+<text x="160" y="256" class="cit-map__l">Uses of GenAI <tspan class="cit-map__n">12</tspan></text><text x="160" y="272" class="cit-map__s">writing feedback, speaking, chatbots</text>
+<circle cx="440" cy="140" r="91" fill="#E4DBFA" fill-opacity=".35" stroke="#8B78C9" stroke-opacity=".25"/>
+<a href="https://doi.org/10.65405/gpcw1y89" target="_blank" rel="noopener"><circle class="cit-dot" cx="450.6" cy="140.0" r="6" fill="#8B78C9"><title>EFL Students’ Error Detection, Correction, and Acceptance Calibration: A Performance-Based Study at the Faculty of Education–Surman (2026), Comprehensive Journal of Science</title></circle></a>
+<a href="https://doi.org/10.52296/vje.2026.912" target="_blank" rel="noopener"><circle class="cit-dot" cx="426.5" cy="152.4" r="6" fill="#8B78C9"><title>AI-Supported Scaffold Design for Lower-Proficiency EFL Learners: Experiences of Pre-Service Teachers in Inclusive Reading Instruction (2026), Vietnam Journal of Education</title></circle></a>
+<a href="https://doi.org/10.1007/s42321-026-00242-6" target="_blank" rel="noopener"><circle class="cit-dot" cx="442.1" cy="116.4" r="6" fill="#8B78C9"><title>Preparing Indonesian Pre-Service English Language Teachers to Develop Generative Artificial Intelligence-Based Teaching Materials (2026), English Teaching &amp; Learning</title></circle></a>
+<a href="https://doi.org/10.24093/awej/call12.2" target="_blank" rel="noopener"><circle class="cit-dot" cx="457.1" cy="162.3" r="6" fill="#8B78C9"><title>Artificial Intelligence in English Language Teaching and Learning: A Scoping Review of Intelligent Computer-Assisted Language Learning (2015–2025) (2026), Arab World English Journal</title></circle></a>
+<a href="https://doi.org/10.21153/tesol2026vol35no2art2263" target="_blank" rel="noopener"><circle class="cit-dot" cx="408.7" cy="134.5" r="6" fill="#8B78C9"><title>Empathetic AI for English speaking fluency: A reflective case study in the English Language Intensive Courses for Overseas Students (ELICOS) context (2026), TESOL in Context</title></circle></a>
+<a href="https://doi.org/10.54855/ijte.26626" target="_blank" rel="noopener"><circle class="cit-dot" cx="469.7" cy="121.1" r="6" fill="#8B78C9"><title>Navigating the AI Turn: Framework for Responsible AI Integration in Language Education (2026), International Journal of TESOL &amp;amp; Education</title></circle></a>
+<a href="https://doi.org/10.1007/s44217-026-01386-0" target="_blank" rel="noopener"><circle class="cit-dot" cx="430.1" cy="176.9" r="6" fill="#8B78C9"><title>AI mediated scaffolding for second language academic writing in EFL composition classrooms (2026), Discover Education</title></circle></a>
+<a href="https://doi.org/10.54963/dtra.v5i1.1900" target="_blank" rel="noopener"><circle class="cit-dot" cx="421.1" cy="103.5" r="6" fill="#8B78C9"><title>Operationalizing SAMR Redefinition in EFL Reading: AI as a Mediating Tool for Literacy Innovation (2026), Digital Technologies Research and Applications</title></circle></a>
+<a href="https://doi.org/10.62567/micjo.v3i1.1827" target="_blank" rel="noopener"><circle class="cit-dot" cx="481.1" cy="155.0" r="6" fill="#8B78C9"><title>ENHANCING ELEMENTARY STUDENTS’ READING LITERACY THROUGH ARTIFICIAL INTELLIGENCE-BASED LEARNING MEDIA (2026), Multidisciplinary Indonesian Center Journal (MICJO)</title></circle></a>
+<a href="https://www.semanticscholar.org/paper/21bc1118d469b5b47066f59683ae0eba268adb57" target="_blank" rel="noopener"><circle class="cit-dot" cx="397.3" cy="157.6" r="6" fill="#8B78C9"><title>A wicked socio-technical problem: Compassionate AI in education - Design propositions for multi-agent systems and field evidence on students&#x27;expectations of compassionate AI (2026)</title></circle></a>
+<a href="https://doi.org/10.55151/ijeedu.v8i2.499" target="_blank" rel="noopener"><circle class="cit-dot" cx="460.6" cy="96.0" r="6" fill="#8B78C9"><title>AI Integration in Vocational EFL in China: A Qualitative Pedagogical Capability Framework from Teachers’ Perspectives (2026), International Journal of Environment, Engineering and Education</title></circle></a>
+<a href="https://doi.org/10.52919/ijmlsp.v7i02.118" target="_blank" rel="noopener"><circle class="cit-dot" cx="455.2" cy="188.5" r="6" fill="#8B78C9"><title>Algorithmic Mediation and Linguistic Futures: Power, Pedagogy, and Practice in Multilingual Worlds (2025), International Journal of Multilingualism and Languages for Specific purposes</title></circle></a>
+<text x="440" y="251" class="cit-map__l">Teacher guidance <tspan class="cit-map__n">12</tspan></text><text x="440" y="267" class="cit-map__s">risks and integration</text>
+<circle cx="735" cy="150" r="81" fill="#FFDCC2" fill-opacity=".35" stroke="#C98B5C" stroke-opacity=".25"/>
+<a href="https://doi.org/10.35870/ljit.v4i2.9174" target="_blank" rel="noopener"><circle class="cit-dot" cx="745.6" cy="150.0" r="6" fill="#C98B5C"><title>Illocutionary Changes and Student Uptake of Generative AI Feedback in Public Service Announcement Script Revision (2026), LANCAH: Jurnal Inovasi dan Tren</title></circle></a>
+<a href="https://doi.org/10.35870/ljit.v4i2.8975" target="_blank" rel="noopener"><circle class="cit-dot" cx="721.5" cy="162.4" r="6" fill="#C98B5C"><title>Towards an AI Literacy Framework for Maritime English Education: Integrating Language, Professional, and Digital Competencies (2026), LANCAH: Jurnal Inovasi dan Tren</title></circle></a>
+<a href="https://doi.org/10.36892/ijlls.v8i6.2855" target="_blank" rel="noopener"><circle class="cit-dot" cx="737.1" cy="126.4" r="6" fill="#C98B5C"><title>Generative AI in Secondary Language Education: Pedagogy, Skills, Outcomes, and Teacher Mediation (2026), International Journal of Language and Literary Studies</title></circle></a>
+<a href="https://doi.org/10.63371/ic.v5.n4.a1741" target="_blank" rel="noopener"><circle class="cit-dot" cx="752.1" cy="172.3" r="6" fill="#C98B5C"><title>Exploring generative AI appropriation in Colombian adults’ informal English learning (2026), Ibero Ciencias - Revista Científica y Académica - ISSN 3072-7197</title></circle></a>
+<a href="https://doi.org/10.56028/aehssr.17.1.546.2026" target="_blank" rel="noopener"><circle class="cit-dot" cx="703.7" cy="144.5" r="6" fill="#C98B5C"><title>Generative Artificial Intelligence-Assisted Second Language Acquisition: A Systematic Review Based on Behavioral, Emotional, and Cognitive Dimensions (2026), Advances in Education, Humanities and Social Science Research</title></circle></a>
+<a href="https://doi.org/10.29140/lea.2026.104152" target="_blank" rel="noopener"><circle class="cit-dot" cx="764.7" cy="131.1" r="6" fill="#C98B5C"><title>An exploratory comparison of ChatGPT-generated and human-made Japanese reading comprehension test items (2026), Language Education &amp;amp; Assessment</title></circle></a>
+<a href="https://doi.org/10.1007/s10639-025-13814-z" target="_blank" rel="noopener"><circle class="cit-dot" cx="725.1" cy="186.9" r="6" fill="#C98B5C"><title>Exploring the transformative power of GenAI in education: an exploratory journey from social studies classes (2025), Education and Information Technologies : Official Journal of the IFIP technical committee on Education</title></circle></a>
+<a href="https://www.semanticscholar.org/paper/f2e8c1cfeab9f0362692f9d2ee9eea7a6c2c41ad" target="_blank" rel="noopener"><circle class="cit-dot" cx="716.1" cy="113.5" r="6" fill="#C98B5C"><title>Technology in Language Teaching &amp; Learning (n.d.)</title></circle></a>
+<a href="https://doi.org/10.1186/s40862-026-00413-9" target="_blank" rel="noopener"><circle class="cit-dot" cx="776.1" cy="165.0" r="6" fill="#C98B5C"><title>Assessed academic writing outcomes in an AI-permitted research methodology course: evidence from EFL university students in Palestine (2026), Asian-Pacific Journal of Second and Foreign Language Education</title></circle></a>
+<text x="735" y="251" class="cit-map__l">Who and where is studied <tspan class="cit-map__n">9</tspan></text><text x="735" y="267" class="cit-map__s">higher ed, EFL, English</text>
+<circle cx="135" cy="390" r="81" fill="#FFD4E3" fill-opacity=".35" stroke="#C9708F" stroke-opacity=".25"/>
+<a href="https://doi.org/10.1007/s44217-026-02369-x" target="_blank" rel="noopener"><circle class="cit-dot" cx="145.6" cy="390.0" r="6" fill="#C9708F"><title>Effects of generative AI assisted grammar instruction on Ethiopian EFL learners’ self-efficacy, metalinguistic awareness, and writing performance (2026), Discover Education</title></circle></a>
+<a href="https://doi.org/10.1515/jccall-2026-0007" target="_blank" rel="noopener"><circle class="cit-dot" cx="121.5" cy="402.4" r="6" fill="#C9708F"><title>Chinese EFL learners’ agency in GenAI-assisted speech learning: a qualitative study through the lens of cultural-historical activity theory (2026), Journal of China Computer-Assisted Language Learning</title></circle></a>
+<a href="https://doi.org/10.3389/fpsyg.2026.1837484" target="_blank" rel="noopener"><circle class="cit-dot" cx="137.1" cy="366.4" r="6" fill="#C9708F"><title>Profiles and transitions of psychological adaptation in AI-assisted Japanese language learning (2026), Frontiers in Psychology</title></circle></a>
+<a href="https://doi.org/10.1186/s40359-026-05198-7" target="_blank" rel="noopener"><circle class="cit-dot" cx="152.1" cy="412.3" r="6" fill="#C9708F"><title>Intersections between AI affordances, autonomous learning, grit and AI-assisted L2 learning attitude: the moderating role of technology trust (2026), BMC Psychology</title></circle></a>
+<a href="https://doi.org/10.51574/jrip.v6i2.5457" target="_blank" rel="noopener"><circle class="cit-dot" cx="103.7" cy="384.5" r="6" fill="#C9708F"><title>Students’ Engagement in AI-Supported English Language Learning: A Qualitative Case Study of Senior High School Students in Palopo City (2026), Jurnal Riset dan Inovasi Pembelajaran</title></circle></a>
+<a href="https://doi.org/10.53577/oot.9.1.1" target="_blank" rel="noopener"><circle class="cit-dot" cx="164.7" cy="371.1" r="6" fill="#C9708F"><title>Comparison of AI-Supported and Traditional English for Specific Purposes Instruction among University Students (2026), Odgojno-obrazovne teme</title></circle></a>
+<a href="https://doi.org/10.54855/979-8-9870112-9-4_7" target="_blank" rel="noopener"><circle class="cit-dot" cx="125.1" cy="426.9" r="6" fill="#C9708F"><title>English Majors’ and Non-English Majors’ Perceptions and Readiness For AI-Assisted Learning in English Language Courses: An Exploratory Study (2026), ICTE Conference Proceedings</title></circle></a>
+<a href="https://www.semanticscholar.org/paper/99116160631b66db72a53cf54b2b9c0dd4e4f2a7" target="_blank" rel="noopener"><circle class="cit-dot" cx="116.1" cy="353.5" r="6" fill="#C9708F"><title>Reconstructing Student Learning Engagement through AI-Supported Service-Learning: Evidence from a Community-Based Educational Intervention in Eastern Indonesia (2025), Jurnal Penelitian dan Pengabdian kepada Masyarakat</title></circle></a>
+<a href="https://doi.org/10.51302/tce.2026.25131" target="_blank" rel="noopener"><circle class="cit-dot" cx="176.1" cy="405.0" r="6" fill="#C9708F"><title>Mediación de la inteligencia artificial en el aprendizaje de la gramática china: uso, percepciones y fiabilidad en estudiantes universitarios (2026), Revista Tecnología, Ciencia y Educación</title></circle></a>
+<text x="135" y="491" class="cit-map__l">Learner engagement <tspan class="cit-map__n">9</tspan></text><text x="135" y="507" class="cit-map__s">motivation and agency</text>
+<circle cx="360" cy="395" r="74" fill="#D6EBC9" fill-opacity=".35" stroke="#79A85E" stroke-opacity=".25"/>
+<a href="https://doi.org/10.54963/dtra.v5i3.6714" target="_blank" rel="noopener"><circle class="cit-dot" cx="370.6" cy="395.0" r="6" fill="#79A85E"><title>Language Ideology Formation in AI-Mediated Educational Context: A Sociolinguistic Analysis (2026), Digital Technologies Research and Applications</title></circle></a>
+<a href="https://doi.org/10.1109/ICISS71466.2026.11715047" target="_blank" rel="noopener"><circle class="cit-dot" cx="346.5" cy="407.4" r="6" fill="#79A85E"><title>When Policy Meets Pedagogy: Pre-service Teachers&#x27; Perspectives on AI Integration in Child-Friendly Classrooms (2026), International Conferences on Information Science and System</title></circle></a>
+<a href="https://doi.org/10.2478/ristal-2026-0005" target="_blank" rel="noopener"><circle class="cit-dot" cx="362.1" cy="371.4" r="6" fill="#79A85E"><title>AI-Assisted Acquisition of Word Meaning While Reading: Results of a Pilot Study (2026), RISTAL</title></circle></a>
+<a href="https://doi.org/10.1109/CSTE69562.2026.11649691" target="_blank" rel="noopener"><circle class="cit-dot" cx="377.1" cy="417.3" r="6" fill="#79A85E"><title>Refinement or Replacement? Comparing Scaffolded and Traditional Prompts in AI Assisted EFL Revision (2026), 2026 8th International Conference on Computer Science and Technologies in Education (CSTE)</title></circle></a>
+<a href="https://doi.org/10.1109/ACCESS.2026.3719079" target="_blank" rel="noopener"><circle class="cit-dot" cx="328.7" cy="389.5" r="6" fill="#79A85E"><title>Self-Regulation, Scaffolding, and the Illusion of Improvement: A Quasi-Experimental Evaluation of an LLM-Based Programming Help Tool (2026), IEEE Access</title></circle></a>
+<a href="https://doi.org/10.36941/jesr-2026-0361" target="_blank" rel="noopener"><circle class="cit-dot" cx="389.7" cy="376.1" r="6" fill="#79A85E"><title>Conceptualizing AI-Driven Learning in Second Language Education (2026), Journal of Educational and Social Research</title></circle></a>
+<a href="https://doi.org/10.1007/s44217-026-02167-5" target="_blank" rel="noopener"><circle class="cit-dot" cx="350.1" cy="431.9" r="6" fill="#79A85E"><title>A scoping review of voice based AI chatbots in EFL learners’ meaning focused speaking in higher education (2026), Discover Education</title></circle></a>
+<text x="360" y="489" class="cit-map__l">Rapid growth <tspan class="cit-map__n">7</tspan></text><text x="360" y="505" class="cit-map__s">of the field</text>
+<circle cx="565" cy="395" r="69" fill="#FFF0B8" fill-opacity=".35" stroke="#B89A2E" stroke-opacity=".25"/>
+<a href="https://doi.org/10.36074/grail-of-science.11.12.2026.026" target="_blank" rel="noopener"><circle class="cit-dot" cx="575.6" cy="395.0" r="6" fill="#B89A2E"><title>THE DIDACTIC POTENTIAL OF GENERATIVE ARTIFICIAL INTELLIGENCE IN FOREIGN LANGUAGE EDUCATION FOR HIGHER EDUCATION STUDENTS (2026), Grail of Science</title></circle></a>
+<a href="https://doi.org/10.61798/ijt.v3i4.1620" target="_blank" rel="noopener"><circle class="cit-dot" cx="551.5" cy="407.4" r="6" fill="#B89A2E"><title>Developing an Integrated YouTube and Generative AI Model for English Learning Among Non-English Majors (2026), International Journal of Teaching</title></circle></a>
+<a href="https://doi.org/10.24093/awej/vol17no3.5" target="_blank" rel="noopener"><circle class="cit-dot" cx="567.1" cy="371.4" r="6" fill="#B89A2E"><title>Artificial Intelligence as a Pedagogical Bridge in Education Reform: Localizing EFL Listening Materials through Generative AI in Resource-Constrained Contexts (2026), Arab World English Journal</title></circle></a>
+<a href="https://doi.org/10.3390/bs16071252" target="_blank" rel="noopener"><circle class="cit-dot" cx="582.1" cy="417.3" r="6" fill="#B89A2E"><title>Domain-Differentiated Generative AI Competency Self-Efficacy Among University EFL Teachers: Patterns and Predictors (2026), Behavioral Science</title></circle></a>
+<a href="https://www.semanticscholar.org/paper/5ce8fd6b8cccf388c89be600da8697b77ee67120" target="_blank" rel="noopener"><circle class="cit-dot" cx="533.7" cy="389.5" r="6" fill="#B89A2E"><title>Artificial Intelligence in Language Education (n.d.)</title></circle></a>
+<a href="https://doi.org/10.29140/97817637116240-21" target="_blank" rel="noopener"><circle class="cit-dot" cx="594.7" cy="376.1" r="6" fill="#B89A2E"><title>Beyond technical competencies: A critical analysis of global research on language teacher AI literacy (2025), Proceedings of the International CALL Research Conference</title></circle></a>
+<text x="565" y="484" class="cit-map__l">Skill imbalance <tspan class="cit-map__n">6</tspan></text><text x="565" y="500" class="cit-map__s">writing dominates</text>
+<circle cx="760" cy="395" r="60" fill="#DCE6F5" fill-opacity=".35" stroke="#6F8BB5" stroke-opacity=".25"/>
+<a href="https://doi.org/10.25082/aere.2026.01.004" target="_blank" rel="noopener"><circle class="cit-dot" cx="770.6" cy="395.0" r="6" fill="#6F8BB5"><title>AI or I? Rethinking the English Teacher in the Age of Generative AI (2026), Advances in Educational Research and Evaluation</title></circle></a>
+<a href="https://doi.org/10.68995/qjmr.v1i1.5" target="_blank" rel="noopener"><circle class="cit-dot" cx="746.5" cy="407.4" r="6" fill="#6F8BB5"><title>An Analysis of Chinese Language Learning Strategies of Korean Undergraduate Students Majoring in Chinese Studies (2026), Quillstone Journal of Multidisciplinary Research</title></circle></a>
+<a href="https://doi.org/10.3390/jintelligence14100236" target="_blank" rel="noopener"><circle class="cit-dot" cx="762.1" cy="371.4" r="6" fill="#6F8BB5"><title>Metacognition in AI-Supported Second Language Learning: A Systematic Review of Constructs, Measures, and Evidence (2016–2026) (2026), Journal of Intelligence</title></circle></a>
+<a href="https://doi.org/10.1109/ACCESS.2026.3743932" target="_blank" rel="noopener"><circle class="cit-dot" cx="777.1" cy="417.3" r="6" fill="#6F8BB5"><title>Multimodal Generative AI in Education: A Systematic Literature Review of Tasks, Modalities, and Methods (2026), IEEE Access</title></circle></a>
+<text x="760" y="475" class="cit-map__l">Evidence quality <tspan class="cit-map__n">4</tspan></text><text x="760" y="491" class="cit-map__s">and review method</text>
+<circle cx="915" cy="395" r="39" fill="#EADFD5" fill-opacity=".35" stroke="#9C8068" stroke-opacity=".25"/>
+<a href="https://doi.org/10.12681/ijltic.44104" target="_blank" rel="noopener"><circle class="cit-dot" cx="915.0" cy="395.0" r="6" fill="#9C8068"><title>Simultaneous Interpreting and AI Text-Mediated Output (2026), International Journal of Language Translation and Intercultural Communication</title></circle></a>
+<text x="915" y="454" class="cit-map__l">Human vs machine <tspan class="cit-map__n">1</tspan></text><text x="915" y="470" class="cit-map__s">interpreting (2025 article)</text>
+</svg>
+    <script>
+// Citing-work map: dots drift in from a loose cloud and settle into their groups, then breathe.
+document.addEventListener('DOMContentLoaded',function(){
+  var m=document.querySelector('.cit-map'); if(!m||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var dots=[].slice.call(m.querySelectorAll('.cit-dot'));
+  dots.forEach(function(d,i){
+    var a=Math.random()*6.283, r=120+Math.random()*260;
+    d.style.transform='translate('+(Math.cos(a)*r).toFixed(0)+'px,'+(Math.sin(a)*r).toFixed(0)+'px)';
+    d.style.opacity=0; d.style.transitionDelay=(i*35)+'ms';
+    d.parentNode.style.animationDelay=(-Math.random()*6).toFixed(2)+'s';
+  });
+  m.classList.add('cit-map--wait');
+  var io=new IntersectionObserver(function(es){
+    if(!es[0].isIntersecting) return; io.disconnect(); m.classList.remove('cit-map--wait'); m.classList.add('cit-map--go');
+    dots.forEach(function(d){ d.style.transform=''; d.style.opacity=''; });
+    setTimeout(function(){ m.classList.add('cit-map--live'); }, dots.length*35+1800);
+  },{threshold:.35});
+  io.observe(m);
+});
+</script>
+    <p class="cit-card__src">Each dot is one citing work, grouped by what it draws from my research; hover for the title, click to open it. Based on the 60 citing works whose citation sentences are available in Semantic Scholar (December 2026); grouping coded by hand.</p>
+  </div>
+</div>
+</details>
+
 <div class="pub-yr"><h3>2027</h3><div>
 
 <details class="pub-acc pub-acc--lang">
