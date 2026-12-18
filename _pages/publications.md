@@ -150,7 +150,7 @@ author_profile: true
 <!-- ========== RESEARCH MAP ========== -->
 <section style="margin:2.2rem 0 1rem">
   <div class="strand-hero">
-    <p class="strand-hero__t">Educators define learni<span class="strand-hero__a">ng<span class="strand-hero__s"> for people and for machines.</span></span></p>
+    <p class="strand-hero__t">Educators define learnin<span class="strand-hero__a">g<span class="strand-hero__s"> for people and for machines.</span></span></p>
   </div>
 
   <div style="display:flex;justify-content:center;gap:0.4rem;margin-bottom:1.2rem;flex-wrap:wrap">
