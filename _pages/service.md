@@ -346,32 +346,65 @@ My service philosophy is to strengthen academic communities through reliable and
 
 <h2>Honors, Awards &amp; Recognitions</h2>
 
-<div class="award-item">
+<div class="fund-pool" id="fundPool">
+  <div class="fund-pool__total"><span id="fundTotal"></span><small>total funding received</small></div>
+  <div class="fund-pool__bar" id="fundBar"></div>
+  <div class="fund-pool__cats">
+    <button class="fund-cat fund-cat--on" data-f="all">All</button>
+    <button class="fund-cat" data-f="grant">Research grants</button>
+    <button class="fund-cat" data-f="travel">Travel &amp; conference support</button>
+    <button class="fund-cat" data-f="schol">Scholarships &amp; fellowships</button>
+    <button class="fund-cat" data-f="recog">Recognitions</button>
+  </div>
+</div>
+<script>
+// ponytail: sums read from the visible amount tags, so new rows count automatically
+document.addEventListener('DOMContentLoaded',function(){
+  var items=[].slice.call(document.querySelectorAll('.award-item[data-cat]')), sum={}, tot=0, cnt={};
+  items.forEach(function(it){
+    var c=it.dataset.cat, m=(it.querySelector('.award-amount')||{}).textContent||'', v=/^\$/.test(m)?parseFloat(m.replace(/[$,]/g,'')):0;
+    sum[c]=(sum[c]||0)+v; cnt[c]=(cnt[c]||0)+1; tot+=v;
+  });
+  var fmt=function(v){return '$'+v.toLocaleString('en-US',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});};
+  document.getElementById('fundTotal').textContent=fmt(tot);
+  document.getElementById('fundBar').innerHTML=['grant','travel','schol'].map(function(c){return '<i class="fund-seg fund-seg--'+c+'" style="flex:'+(sum[c]||0)+'" title="'+fmt(sum[c]||0)+'"></i>';}).join('');
+  [].forEach.call(document.querySelectorAll('.fund-cat'),function(b){
+    var c=b.dataset.f;
+    if(c!=='all') b.insertAdjacentHTML('beforeend',' <span>'+(c==='recog'?cnt[c]:fmt(sum[c]||0))+'</span>');
+    b.onclick=function(){
+      [].forEach.call(document.querySelectorAll('.fund-cat'),function(x){x.classList.toggle('fund-cat--on',x===b);});
+      items.forEach(function(it){it.style.display=(c==='all'||it.dataset.cat===c)?'':'none';});
+    };
+  });
+});
+</script>
+
+<div class="award-item" data-cat="grant">
   <div style="flex:1"><strong>Student-Led Synergy Grant</strong><br><span style="font-size:0.85rem;color:#718096">College of Education, Purdue University &middot; Student Leader &middot; Orchestrating AI-Generated Materials in the Mathematics Classroom: Co-Designed Workshops with Teachers in Ireland</span></div>
-  <div class="award-right"><span class="award-amount">Awarded</span><br><span style="font-size:0.78rem;color:#718096">2026&ndash;27</span></div>
+  <div class="award-right"><span class="award-amount">$500</span><br><span style="font-size:0.78rem;color:#718096">2026&ndash;27</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="travel">
   <div style="flex:1"><strong>Graduate Student Conference Support Award</strong><br><span style="font-size:0.85rem;color:#718096">Office of the Dean, College of Education, Purdue University &middot; AECT 2026 International Convention, Chicago</span></div>
   <div class="award-right"><span class="award-amount">$500</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="travel">
   <div style="flex:1"><strong>Graduate Student Travel Award</strong><br><span style="font-size:0.85rem;color:#718096">Department of Curriculum &amp; Instruction, College of Education, Purdue University &middot; AECT 2026 International Convention, Chicago</span></div>
   <div class="award-right"><span class="award-amount">$365</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="travel">
   <div style="flex:1"><strong>LDT Graduate Travel Support</strong><br><span style="font-size:0.85rem;color:#718096">Learning Design &amp; Technology Program, Purdue University &middot; 2026&ndash;27 conference travel</span></div>
   <div class="award-right"><span class="award-amount">$200</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="grant">
   <div style="flex:1"><strong>Summer Research Grant</strong><br><span style="font-size:0.85rem;color:#718096">Department of Curriculum &amp; Instruction, College of Education, Purdue University &middot; .50 FTE GRA with tuition remission</span></div>
   <div class="award-right"><span class="award-amount">$4,695.68</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="recog">
   <span style="flex-shrink:0;cursor:pointer" title="View certificate" onclick="openSvcLightbox('/images/service/wdea-cert.jpg')">
     <img src="/images/service/wdea-cert.jpg" alt="WDEA Top 10 Best Practices in AIED certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e8edf5;box-shadow:0 3px 10px rgba(15,23,42,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
   </span>
@@ -379,7 +412,7 @@ My service philosophy is to strengthen academic communities through reliable and
   <div class="award-right"><span class="award-amount">Top 10</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="grant">
   <span style="flex-shrink:0;cursor:pointer" title="View certificate" onclick="openSvcLightbox('/images/service/shahlab-cert.jpg')">
     <img src="/images/service/shahlab-cert.jpg" alt="ShahLab.AI AI for Social Good Seed Grant Funding Competition certificate" style="width:88px;height:auto;display:block;border-radius:6px;border:1px solid #e8edf5;box-shadow:0 3px 10px rgba(15,23,42,.12);transition:transform .25s" onmouseover="this.style.transform='scale(1.6)'" onmouseout="this.style.transform='scale(1)'">
   </span>
@@ -387,27 +420,27 @@ My service philosophy is to strengthen academic communities through reliable and
   <div class="award-right"><span class="award-amount">$2,000</span><br><span style="font-size:0.78rem;color:#718096">2026</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="recog">
   <div style="flex:1"><strong>Data Stewardship Award &mdash; Finalist</strong><br><span style="font-size:0.85rem;color:#718096">Purdue Libraries (NSF-funded initiative), for PeteChat</span></div>
   <div class="award-right"><span class="award-amount">Finalist</span><br><span style="font-size:0.78rem;color:#718096">AY 2025</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="travel">
   <div style="flex:1"><strong>LDT Travel Support Program</strong><br><span style="font-size:0.85rem;color:#718096">Curriculum &amp; Instruction and LDT Programs, Purdue University</span></div>
   <div class="award-right"><span class="award-amount">$250</span><br><span style="font-size:0.78rem;color:#718096">2025</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="schol">
   <div style="flex:1"><strong>Erasmus+ Scholarship</strong><br><span style="font-size:0.85rem;color:#718096">University of Silesia, Department of Linguistics</span></div>
   <div class="award-right"><span class="award-amount">$5,000</span><br><span style="font-size:0.78rem;color:#718096">2024</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="schol">
   <div style="flex:1"><strong>National Academic Fellowship</strong><br><span style="font-size:0.85rem;color:#718096">Northeastern University, Department of Interpreting</span></div>
   <div class="award-right"><span class="award-amount">$2,000</span><br><span style="font-size:0.78rem;color:#718096">2023&ndash;2024</span></div>
 </div>
 
-<div class="award-item">
+<div class="award-item" data-cat="schol">
   <div style="flex:1"><strong>National Undergraduate Award</strong><br><span style="font-size:0.85rem;color:#718096">Southwest University of Science and Technology, Department of Translation</span></div>
   <div class="award-right"><span class="award-amount">$750</span><br><span style="font-size:0.78rem;color:#718096">2019</span></div>
 </div>

@@ -1,0 +1,113 @@
+<!-- Soft UI trial (2026-12-17): pastel tags, pill filters, softer cards and lines -->
+<style>
+  :root {
+    --ink: #2B2D3A; --ink-2: #4A4D5C; --ink-3: #6E7080;
+    --line: rgba(43,45,58,.08); --pill: rgba(43,45,58,.06);
+    --soft-shadow: 0 4px 24px rgba(43,45,58,.05);
+    --t-pink: #FFD4E3; --t-teal: #C8E8E8; --t-apricot: #FFDCC2; --t-green: #D6EBC9; --t-lilac: #E4DBFA;
+  }
+  /* 5. two ink tones for text */
+  html body .page__content { color: var(--ink-2); }
+  html body .pub-item__t, html body .conf-item__t, html body .pub-item__m strong,
+  html body .teach-card__org, html body .svc-card__org, html body .design-card__title { color: var(--ink); }
+  html body .pub-item__m, html body .conf-item__m, html body .teach-card__meta, html body .svc-card__meta { color: var(--ink-3); }
+  html body .teach-card__desc, html body .svc-card__desc, html body .design-card__desc,
+  html body .research-stmt, html body .philosophy { color: var(--ink-2); }
+
+  /* 1. pastel tags with dark text */
+  html body .pub-badge, html body .design-tag, html body .strand-tag {
+    font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none;
+    padding: 2px 8px; border-radius: 6px; color: var(--ink) !important; line-height: 1.5;
+  }
+  html body .pub-badge--q1, html body .design-tag--web { background: var(--t-green); }
+  html body .pub-badge--q2, html body .pub-badge--doi, html body .design-tag--canva { background: var(--t-teal); }
+  html body .pub-badge--ur, html body .design-tag--print { background: var(--t-apricot); }
+  html body .pub-badge--upcoming, html body .pub-badge--conf, html body .design-tag--video { background: var(--t-lilac); }
+  html body .pub-badge--pdf, html body .pub-badge--talk, html body .design-tag--figma, html body .design-tag--branding { background: var(--t-pink); }
+  html body .pub-badge--web { background: var(--t-green); }
+  html body .pub-badge[style] { background: var(--t-lilac) !important; }
+
+  /* 6. strand tags, one pastel per research strand */
+  .strand-tag { display: inline-block; margin-right: 6px; vertical-align: 1px; }
+  .strand-tag--lang { background: var(--t-teal); }
+  .strand-tag--hai { background: var(--t-lilac); }
+  .strand-tag--evid { background: var(--t-apricot); }
+
+  /* 2. filter buttons as soft pills */
+  html body .rdr-fb { font-size: 13px; padding: 5px 12px; border: 0; border-radius: 999px; background: var(--pill); color: var(--ink-2); box-shadow: none; }
+  html body .rdr-fb:hover { background: rgba(43,45,58,.1); transform: none; }
+  html body .rdr-fb--on { background: var(--ink); color: #fff; box-shadow: none; }
+
+  /* 3. cards: 16px corners, hairline border, faint shadow */
+  html body .research-stmt, html body .philosophy, html body .teach-card,
+  html body .design-card, html body .featured-project {
+    border-radius: 16px; border: 1px solid var(--line); box-shadow: var(--soft-shadow);
+  }
+  html body .research-stmt:hover, html body .philosophy:hover, html body .teach-card:hover,
+  html body .design-card:hover, html body .featured-project:hover {
+    border-color: rgba(43,45,58,.14); box-shadow: 0 8px 28px rgba(43,45,58,.08);
+  }
+
+  /* 4. hairline dividers */
+  html body .pub-item, html body .conf-item { border-bottom-color: var(--line); }
+  html body .page__content h2 { border-bottom: 1px solid var(--line); }
+
+  /* homepage timeline: soft pill filters, pastel tags, hairlines */
+  html body .jny-fbtn { font-family: inherit; font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 999px; color: var(--ink) !important; }
+  html body .jny-fbtn[onclick*="'edu'"] { background: var(--t-lilac) !important; }
+  html body .jny-fbtn[onclick*="'pub'"] { background: var(--t-teal) !important; }
+  html body .jny-fbtn[onclick*="'work'"] { background: var(--t-green) !important; }
+  html body .jny-fbtn[onclick*="'talk'"] { background: var(--t-apricot) !important; }
+  html body .jny-fbtn[onclick*="'award'"] { background: var(--t-pink) !important; }
+  html body .jny-fbtn:not(.active):hover { filter: brightness(.96); }
+  html body .jny-fbtn.active { background: var(--ink) !important; color: #fff !important; }
+  html body .jny-tag { font-size: 10px; font-weight: 500; letter-spacing: 0; padding: 1px 6px; border-radius: 6px; color: var(--ink) !important; }
+  html body .jny-tag[style*="dcfce7"] { background: var(--t-green) !important; }
+  html body .jny-tag[style*="dbeafe"] { background: var(--t-teal) !important; }
+  html body .jny-tag[style*="ede9fe"] { background: var(--t-lilac) !important; }
+  html body .jny-tag[style*="fce7f3"] { background: var(--t-pink) !important; }
+  html body .jny-chip { border-radius: 10px; border-color: var(--line); }
+  html body .jny-chip:hover { box-shadow: 0 6px 18px rgba(43,45,58,.08); }
+  html body .jny-frame { border-color: var(--line); box-shadow: var(--soft-shadow); }
+  html body .jny-table th { border-bottom-color: var(--line); }
+  html body .jny-table td { border-bottom-color: rgba(43,45,58,.05); }
+
+  /* Expandable publication rows: native details/summary, own implementation */
+  .pub-acc { --c: var(--t-teal); --tint: #F2F9F9; border-radius: 12px; transition: background-color .2s; }
+  .pub-acc--hai { --c: var(--t-lilac); --tint: #F8F5FE; }
+  .pub-acc--evid { --c: var(--t-apricot); --tint: #FFF7F0; }
+  .pub-acc > summary { list-style: none; cursor: pointer; padding: 12px 10px !important; border-radius: 12px; }
+  .pub-acc > summary::-webkit-details-marker { display: none; }
+  .pub-acc > summary .pub-item__bd { flex: 1; }
+  .pub-acc > summary:focus-visible { outline: 2px solid var(--ink-3); outline-offset: 2px; }
+  .pub-acc__btn { flex: none; width: 24px; height: 24px; margin-top: 2px; border-radius: 50%; background: var(--c); position: relative; transition: transform .2s; }
+  .pub-acc__btn::before, .pub-acc__btn::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 1.5px; background: var(--ink); transform: translate(-50%,-50%); }
+  .pub-acc__btn::after { transform: translate(-50%,-50%) rotate(90deg); }
+  .pub-acc[open] { background: var(--tint); border-bottom-color: transparent; }
+  .pub-acc[open] > summary { border-bottom-color: transparent; }
+  .pub-acc[open] .pub-acc__btn { transform: rotate(45deg); }
+  .pub-acc__body { padding: 0 44px 14px 10px; font-size: .86rem; line-height: 1.6; color: var(--ink-2); max-width: 640px; }
+  .pub-acc__body p { margin: 0 0 6px !important; }
+  .pub-acc__body a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+  @media (min-width: 600px) { .pub-acc__body { margin-left: 100px; } }
+
+  /* Service: award tags by category + funding pool */
+  html body .svc-content .award-amount { font-size: 12px; font-weight: 500; color: var(--ink); background: var(--t-green); padding: 3px 9px; border-radius: 6px; }
+  html body .award-item[data-cat="grant"] .award-amount { background: var(--t-teal); }
+  html body .award-item[data-cat="travel"] .award-amount { background: var(--t-apricot); }
+  html body .award-item[data-cat="schol"] .award-amount { background: var(--t-lilac); }
+  html body .award-item[data-cat="recog"] .award-amount { background: var(--t-pink); }
+  .fund-pool { border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--soft-shadow); padding: 18px 20px; margin: 4px 0 18px; }
+  .fund-pool__total span { font-size: 28px; font-weight: 600; color: var(--ink); letter-spacing: -.5px; }
+  .fund-pool__total small { margin-left: 10px; font-size: 13px; color: var(--ink-3); }
+  .fund-pool__bar { display: flex; gap: 3px; height: 10px; margin: 12px 0 14px; }
+  .fund-seg { border-radius: 999px; min-width: 6px; }
+  .fund-seg--grant { background: var(--t-teal); } .fund-seg--travel { background: var(--t-apricot); } .fund-seg--schol { background: var(--t-lilac); }
+  .fund-pool__cats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fund-cat { font-family: inherit; font-size: 13px; font-weight: 500; color: var(--ink); border: 0; border-radius: 999px; padding: 6px 13px; cursor: pointer; background: var(--pill); transition: background-color .2s, color .2s; }
+  .fund-cat[data-f="grant"] { background: var(--t-teal); } .fund-cat[data-f="travel"] { background: var(--t-apricot); }
+  .fund-cat[data-f="schol"] { background: var(--t-lilac); } .fund-cat[data-f="recog"] { background: var(--t-pink); }
+  .fund-cat span { color: var(--ink-2); font-weight: 400; }
+  html body .fund-cat.fund-cat--on { background: var(--ink); color: #fff; }
+  html body .fund-cat.fund-cat--on span { color: rgba(255,255,255,.75); }
+</style>

@@ -574,73 +574,94 @@ author_profile: true
 
 <div class="pub-yr"><h3>2027</h3><div>
 
-<a class="pub-item" href="/publication/2027-less-convenience-more-agency">
-  <div class="pub-item__bd">
+<details class="pub-acc pub-acc--lang">
+<summary class="pub-item">  <div class="pub-item__bd">
     <p class="pub-item__t">Less Convenience, More Agency: A Randomised Trial of Productive Friction in GenAI-Assisted Writing <span class="pub-badge pub-badge--q1">Q1 &middot; IF = 8.0</span></p>
-    <p class="pub-item__m">Fei, X., Xia, Y., Yang, P., Huang, W., <strong>Tan, L.</strong>, &amp; Sun, L. &middot; <i>System, 145</i>, 104228</p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--lang">Language</span>Fei, X., Xia, Y., Yang, P., Huang, W., <strong>Tan, L.</strong>, &amp; Sun, L. &middot; <i>System, 145</i>, 104228</p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><a href="/publication/2027-less-convenience-more-agency">Read more</a></div>
+</details>
 
 </div></div>
 
 <div class="pub-yr"><h3>2026</h3><div>
 
-<a class="pub-item" href="/publication/2026-tutor-not-solver">
-  <img class="pub-item__th" src="/images/pubs/petechat-arxiv-positioning.jpg" alt="PeteChat positioning figure">
+<details class="pub-acc pub-acc--hai">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/petechat-arxiv-positioning.jpg" alt="PeteChat positioning figure">
   <div class="pub-item__bd">
     <p class="pub-item__t">Tutor, Not Solver: Designing a Guardrailed AI Assistant for Learning in Higher Education: A Design Case of PeteChat <span class="pub-badge pub-badge--web">arXiv preprint</span></p>
-    <p class="pub-item__m">Li, B., <strong>Tan, L.</strong>, Zakharov, W., Acton, C. B., &amp; Qiu, Q. &middot; <i>arXiv:2606.09845</i></p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--hai">Human-AI</span>Li, B., <strong>Tan, L.</strong>, Zakharov, W., Acton, C. B., &amp; Qiu, Q. &middot; <i>arXiv:2606.09845</i></p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>A design-based research case of PeteChat, a locally hosted, course-aligned AI tutor at Purdue University. A 284-message baseline analysis and four expert sessions inform eight design principles for assessment-aware AI tutors.</p><a href="/publication/2026-tutor-not-solver">Read more</a></div>
+</details>
 
-<a class="pub-item" href="/publication/answer-bot-to-tutor">
-  <img class="pub-item__th" src="/images/pubs/answer-bot-to-tutor.png" alt="PeteChat design story">
+<details class="pub-acc pub-acc--hai">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/answer-bot-to-tutor.png" alt="PeteChat design story">
   <div class="pub-item__bd">
     <p class="pub-item__t">From Answer Bot to Course Tutor: A Practical Design Case of a Guardrailed AI Assistant in Higher Education <span class="pub-badge pub-badge--upcoming">In Press</span></p>
-    <p class="pub-item__m">Li, B., <strong>Tan, L.</strong>, Zakharov, W., Qiu, Q., &amp; Acton, C. &middot; <i>Invited book chapter, Springer</i></p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--hai">Human-AI</span>Li, B., <strong>Tan, L.</strong>, Zakharov, W., Qiu, Q., &amp; Acton, C. &middot; <i>Invited book chapter, Springer</i></p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>A design case of PeteChat, a course-aligned, guardrailed AI tutor built to keep students reasoning within the course rather than handing them finished work.</p><a href="/publication/answer-bot-to-tutor">Read more</a></div>
+</details>
 
-<a class="pub-item" href="/publication/2026-doubao-genai-efl">
-  <img class="pub-item__th" src="/images/pubs/doubao-model.jpg" alt="AI-Human collaborative model">
+<details class="pub-acc pub-acc--lang">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/doubao-model.jpg" alt="AI-Human collaborative model">
   <div class="pub-item__bd">
     <p class="pub-item__t">Doubao as a GenAI Scaffold in Senior High School EFL Writing <span class="pub-badge pub-badge--q2">Q2</span></p>
-    <p class="pub-item__m">Wang, S. &amp; <strong>Tan, L.</strong> &middot; <i>Psicologia Educativa, 14</i>, 19&ndash;33</p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--lang">Language</span>Wang, S. &amp; <strong>Tan, L.</strong> &middot; <i>Psicologia Educativa, 14</i>, 19&ndash;33</p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>A mixed-methods case study examining senior high school students experiences using Doubao for AI-assisted English writing feedback.</p><a href="/publication/2026-doubao-genai-efl">Read more</a></div>
+</details>
 
 </div></div>
 
 <div class="pub-yr"><h3>2025</h3><div>
 
-<a class="pub-item" href="/publication/2025-two-years-innovation">
-  <img class="pub-item__th" src="/images/pubs/two-years-edu-levels.jpg" alt="Educational levels distribution chart">
+<details class="pub-acc pub-acc--lang">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/two-years-edu-levels.jpg" alt="Educational levels distribution chart">
   <div class="pub-item__bd">
     <p class="pub-item__t">Two Years of Innovation: A Systematic Review of Empirical GenAI Research in Language Learning <span class="pub-badge pub-badge--q1">Q1 &middot; IF = 23.4</span></p>
-    <p class="pub-item__m">Li, B., <strong>Tan, L.Y.</strong>, Wang, C., &amp; Lowell, V. &middot; <i>Computers and Education: AI, 9</i>, 100445</p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--lang">Language</span>Li, B., <strong>Tan, L.Y.</strong>, Wang, C., &amp; Lowell, V. &middot; <i>Computers and Education: AI, 9</i>, 100445</p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>A PRISMA systematic review analyzing 144 peer-reviewed articles on generative AI in language learning and teaching (2023–2024).</p><a href="/publication/2025-two-years-innovation">Read more</a></div>
+</details>
 
-<a class="pub-item" href="/publication/2025-pointing-to-context">
-  <img class="pub-item__th" src="/images/pubs/mjss-cover.jpg" alt="Human vs machine interpreting">
+<details class="pub-acc pub-acc--lang">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/mjss-cover.jpg" alt="Human vs machine interpreting">
   <div class="pub-item__bd">
     <p class="pub-item__t">Pointing to Context from a Relevance Theory Perspective: Human vs. Machine Interpreting</p>
-    <p class="pub-item__m"><strong>*Tan, L.Y.</strong> &amp; Gao, L. &middot; <i>Mediterranean Journal of Social Sciences, 16</i>(3), 1</p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--lang">Language</span><strong>*Tan, L.Y.</strong> &amp; Gao, L. &middot; <i>Mediterranean Journal of Social Sciences, 16</i>(3), 1</p>
     <p class="pub-item__note">Earlier version presented at the XXIInd International CALL Conference, Tokyo, Japan (2024).</p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>A quantitative quasi-experimental study comparing context-awareness capabilities of human interpreters vs. machine translation devices using Relevance Theory and Coh-Metrix analysis.</p><a href="/publication/2025-pointing-to-context">Read more</a></div>
+</details>
 
 </div></div>
 
 <div class="pub-yr"><h3>2023</h3><div>
 
-<a class="pub-item" href="/publication/2023-clil-translation">
-  <img class="pub-item__th" src="/images/pubs/clil-cover.png" alt="CLIL paper">
+<details class="pub-acc pub-acc--lang">
+<summary class="pub-item">  <img class="pub-item__th" src="/images/pubs/clil-cover.png" alt="CLIL paper">
   <div class="pub-item__bd">
     <p class="pub-item__t">Study on MTI Talent Cultivation Mode from the Perspective of CLIL</p>
-    <p class="pub-item__m">Gao, L. &amp; <strong>*Tan, Y.</strong> &middot; <i>Education Advances, 13</i>(12), 10029&ndash;10034</p>
+    <p class="pub-item__m"><span class="strand-tag strand-tag--lang">Language</span>Gao, L. &amp; <strong>*Tan, Y.</strong> &middot; <i>Education Advances, 13</i>(12), 10029&ndash;10034</p>
   </div>
-</a>
+  <span class="pub-acc__btn" aria-hidden="true"></span>
+</summary>
+<div class="pub-acc__body"><p>This study proposes CLIL-inspired reforms for Master of Translation and Interpreting programs.</p><a href="/publication/2023-clil-translation">Read more</a></div>
+</details>
 
 </div></div>
 
@@ -650,7 +671,7 @@ author_profile: true
   <span class="conf-item__y">2026</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> Scaffolding Extramural GAI-mediated Informal Digital Learning of English for Pragmatic Competence: An Epistemic Network Analysis</p>
-    <p class="conf-item__m"><strong>*Tan, L.</strong>, Lowell, V., Li, B., &amp; Fei, X. &middot; AECT International Convention, Chicago, IL &middot; Nov 2026</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--lang">Language</span><strong>*Tan, L.</strong>, Lowell, V., Li, B., &amp; Fei, X. &middot; AECT International Convention, Chicago, IL &middot; Nov 2026</p>
     <style>.mmari-strip.aect26-strip img{flex:1 1 0;max-width:150px;height:auto;aspect-ratio:4/3}</style>
     <div class="mmari-strip aect26-strip" style="margin:.6rem 0 0">
       <img src="/images/aect26/1.jpg" alt="Lily Tan presenting at AECT 2026, Palmer House, Chicago" style="object-position:30% 50%">
@@ -666,7 +687,7 @@ author_profile: true
   <span class="conf-item__y">2026</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> A Design Case of PeteChat: Designing AI Tutors That Teach Students How to Think, Not What to Answer</p>
-    <p class="conf-item__m">Li, B., <strong>Tan, L.</strong>, Zakharov, W., Qiu, Q., &amp; Acton, C. &middot; AECT International Convention, Chicago, IL &middot; Nov 2026</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--hai">Human-AI</span>Li, B., <strong>Tan, L.</strong>, Zakharov, W., Qiu, Q., &amp; Acton, C. &middot; AECT International Convention, Chicago, IL &middot; Nov 2026</p>
   </div>
 </div>
 
@@ -676,7 +697,7 @@ author_profile: true
   <img class="pub-item__th" src="/images/pubs/p12-2026-cert.jpg" alt="Purdue AI in P-12 Education Conference 2026 certificate, Lily Tan">
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> From IDLE to AI-Mediated IDLE: What 214 Studies Can and Cannot Tell Us About Informal Digital Learning of English</p>
-    <p class="conf-item__m"><strong>Tan, L.</strong>, Lowell, V., Li, B., &amp; Fei, X. &middot; Purdue AI in P-12 Education Conference, West Lafayette, IN &middot; Nov 2026</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--lang">Language</span><strong>Tan, L.</strong>, Lowell, V., Li, B., &amp; Fei, X. &middot; Purdue AI in P-12 Education Conference, West Lafayette, IN &middot; Nov 2026</p>
   </div>
 </a>
 
@@ -684,7 +705,7 @@ author_profile: true
   <span class="conf-item__y">2026</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> A Meta-analysis on the Achievement of Technology on Students from Low-income Families</p>
-    <p class="conf-item__m"><strong>*Tan, L.</strong>, Lowell, V., &amp; Li, B. &middot; AERA Annual Meeting, Los Angeles, CA &middot; Apr 2026</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--evid">Evidence</span><strong>*Tan, L.</strong>, Lowell, V., &amp; Li, B. &middot; AERA Annual Meeting, Los Angeles, CA &middot; Apr 2026</p>
   </div>
 </a>
 
@@ -693,7 +714,7 @@ author_profile: true
   <img class="pub-item__th pub-item__th--tall" src="/images/pubs/clawdbot-poster.jpg" alt="Clawdbot Unboxed talk poster">
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--talk">Talk</span> Clawdbot Unboxed: What It Does, Why It&rsquo;s Hot, and Where It Breaks</p>
-    <p class="conf-item__m"><strong>Tan, L.</strong> &middot; Invited talk, AI Lunch and Learn Series, Purdue College of Education</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--hai">Human-AI</span><strong>Tan, L.</strong> &middot; Invited talk, AI Lunch and Learn Series, Purdue College of Education</p>
     <p class="pub-item__note">A hands-on unboxing of Clawdbot for the College of Education AI community &middot; poster and slides on the talk page.</p>
   </div>
 </a>
@@ -702,7 +723,7 @@ author_profile: true
   <span class="conf-item__y">2025</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> Assessing the Effects of Extramural GAI-mediated IDLE on Pragmatic Competence</p>
-    <p class="conf-item__m"><strong>Tan, L.</strong>, Lowell, V. &amp; Li, B. &middot; Purdue AI in P-12 Conference, West Lafayette, IN</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--lang">Language</span><strong>Tan, L.</strong>, Lowell, V. &amp; Li, B. &middot; Purdue AI in P-12 Conference, West Lafayette, IN</p>
   </div>
 </div>
 
@@ -710,7 +731,7 @@ author_profile: true
   <span class="conf-item__y">2025</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> Artificial Authenticity and Academic Integrity in an Age of Generative AI</p>
-    <p class="conf-item__m">Li, B., Wang, J., &amp; <strong>Tan, L.</strong> &middot; AECT International Convention, Las Vegas, NV</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--evid">Evidence</span>Li, B., Wang, J., &amp; <strong>Tan, L.</strong> &middot; AECT International Convention, Las Vegas, NV</p>
   </div>
 </div>
 
@@ -718,7 +739,7 @@ author_profile: true
   <span class="conf-item__y">2024</span>
   <div class="conf-item__bd">
     <p class="conf-item__t"><span class="pub-badge pub-badge--conf">Conf</span> Pointing to Context from a Relevance Theory Perspective: A Comparative Study of Human and Machine Interpreting</p>
-    <p class="conf-item__m"><strong>Tan, L.</strong> &middot; XXIInd International CALL Conference, Tokyo, Japan &middot; Sep 2024</p>
+    <p class="conf-item__m"><span class="strand-tag strand-tag--lang">Language</span><strong>Tan, L.</strong> &middot; XXIInd International CALL Conference, Tokyo, Japan &middot; Sep 2024</p>
   </div>
 </a>
 
