@@ -150,7 +150,7 @@ author_profile: true
 <!-- ========== RESEARCH MAP ========== -->
 <section style="margin:2.2rem 0 1rem">
   <div class="strand-hero">
-    <p class="strand-hero__t">Educators define learnin<span class="strand-hero__a">g<span class="strand-hero__s"> for people and for machines.</span></span></p>
+    <p class="strand-hero__t">Educators define learnin<span class="strand-hero__a">g<span class="strand-hero__s"> <b class="strand-hero__k" style="--k:#6366f1">H</b>ow <b class="strand-hero__k" style="--k:#8b5cf6">C</b>an <b class="strand-hero__k" style="--k:#c04fd8">I</b>nteraction <b class="strand-hero__k" style="--k:#ec4899">A</b>mplify <b class="strand-hero__k" style="--k:#f97316">I</b>nsight?</span></span></p>
   </div>
 
   <div style="display:flex;justify-content:center;gap:0.4rem;margin-bottom:1.2rem;flex-wrap:wrap">
