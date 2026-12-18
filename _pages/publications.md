@@ -673,6 +673,24 @@ author_profile: true
     <p class="pub-item__t" style="margin:0"><a href="https://engineering.purdue.edu/VIP/teams/tagged_items/ai-for-education">VIP AIE: AI for Education Team</a> <span class="pub-badge pub-badge--web">Team Member</span></p>
     <p class="pub-item__m" style="margin-top:4px">Vertically Integrated Projects, Purdue University &middot; Advisors: <a href="https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=238920">Dr. Qiang Qiu</a> and <a href="https://guides.lib.purdue.edu/prf.php?account_id=103752">Dr. Wei Zakharov</a></p>
     <p class="team-card__d">Research on PeteChat, a guardrailed, course-aligned AI tutor for higher education.</p>
+    <style>
+      .pc-g { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: .8rem 0 .4rem; }
+      .pc-g__i { position: relative; display: block; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line); aspect-ratio: 16/10; }
+      .pc-g__hero { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; background: #cfb991; }
+      .pc-g .pc-g__hero img { position: absolute; inset: 0; object-fit: contain; object-position: center; }
+      .pc-g__i img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .3s; }
+      
+      .pc-g__i span { position: absolute; left: 0; right: 0; bottom: 0; padding: .3rem .5rem; font-size: .7rem; line-height: 1.3; color: var(--ink); background: rgba(255,255,255,.88); }
+      @media (max-width: 700px) { .pc-g { grid-template-columns: repeat(2, 1fr); } }
+    </style>
+    <div class="pc-g">
+      <div class="pc-g__i pc-g__hero"><img src="/images/research/petechat/petechat-home.jpg" alt="PeteChat sign-in page" loading="lazy"><span>PeteChat sign-in page</span></div>
+      <div class="pc-g__i"><img src="/images/research/petechat/overview.jpg" alt="From current reality to PeteChat" loading="lazy"><span>From current reality to PeteChat</span></div>
+      <div class="pc-g__i"><img src="/images/research/petechat/prototype.jpg" alt="Second prototype with SRL features" loading="lazy"><span>Second prototype with SRL features</span></div>
+      <div class="pc-g__i"><img src="/images/research/petechat/interface-states.jpg" alt="Interface states: onboarding, goal setting, hint-first support" loading="lazy"><span>Interface states: onboarding, goal setting, hint-first support</span></div>
+      <div class="pc-g__i"><img src="/images/research/petechat/architecture.jpg" alt="Mixture-of-experts routing and RAG pipeline" loading="lazy"><span>Mixture-of-experts routing and RAG pipeline</span></div>
+    </div>
+    <p class="team-card__m" style="font-size:.72rem;color:var(--ink-3);margin:0 0 .6rem">Figures from Li, Tan, Zakharov, Acton, &amp; Qiu (2026). To see them in full, please open the preprint below.</p>
     <p class="team-card__h">PeteChat outputs</p>
     <ul class="team-out">
       <li><span class="team-out__k team-out__k--pub">Preprint</span><a href="/publication/2026-tutor-not-solver">Tutor, Not Solver: Designing a Guardrailed AI Assistant for Learning in Higher Education</a><small>arXiv, 2026</small></li>
@@ -689,7 +707,7 @@ author_profile: true
     <p style="font-size:.85rem;color:#4a5568;line-height:1.7;margin:.7rem 0 0">Selected participant in an NSF-funded training institute on modern meta-analysis hosted by Georgia State University, learning from <a href="https://scholar.google.com/citations?user=4gzTEBYAAAAJ" target="_blank" rel="noopener">Terri Pigott</a>, <a href="https://scholar.google.com/citations?user=WPYewbEAAAAJ" target="_blank" rel="noopener">Ryan Williams</a>, and <a href="https://scholar.google.com/citations?user=8avc3psAAAAJ" target="_blank" rel="noopener">Elizabeth Tipton</a>, together with the institute&rsquo;s graduate students. The program covered effect-size computation and synthesis workflows in R/RStudio and Open Science practices for transparent, reproducible evidence synthesis. This training directly supports my evidence-synthesis research line.</p>
     <style>
       .mmari-strip{display:flex;gap:8px;margin-top:.9rem}
-      .mmari-strip img{flex:1;min-width:0;height:90px;object-fit:cover;border-radius:8px;border:1px solid #eee9f3;transition:transform .3s ease,box-shadow .3s}
+      .mmari-strip img{flex:1;min-width:0;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid #eee9f3;transition:transform .3s ease,box-shadow .3s}
       .mmari-strip img:hover{transform:scale(2.2);box-shadow:0 10px 30px rgba(30,27,75,.25);position:relative;z-index:5}
       .mmari-strip img:first-child:hover{transform-origin:left center}
       .mmari-strip img:last-child:hover{transform-origin:right center}
