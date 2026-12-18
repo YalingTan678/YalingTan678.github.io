@@ -494,27 +494,8 @@ I believe great design serves learning. Whether it's a course interface, a confe
     <div style="display:flex;flex-wrap:wrap;gap:0.45rem 0.5rem;margin-top:0.6rem;">
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://engineering.purdue.edu/ExStudio/teams-history/teams-fa26/','_blank')">Experience Studio Fall 2026 teams &rarr;</span>
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://www.linkedin.com/feed/update/urn:li:ugcPost:7526714501593972736/','_blank')">LinkedIn post &rarr;</span>
-    <span class="design-card__link" style="margin-top:0;" onclick="window.open('/files/design/KLI_Final_Presentation_Team.pdf','_blank')">Final presentation (team, PDF) &rarr;</span>
-    <span class="design-card__link" style="margin-top:0;" onclick="window.open('/files/design/KLI_Team_Documentation.pdf','_blank')">Documentation (team, PDF) &rarr;</span>
-    <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://www.figma.com/proto/xKYq3oimlCP4c212H4EdNv/-HANDOFF--Purdue-UX-x-KLI-Design?node-id=718-330&amp;p=f&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=718%3A330&amp;page-id=366%3A2','_blank')">Figma prototype &rarr;</span>
     </div>
   </div>
-</div>
-<style>
-  .kli-slides { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: -.4rem 0 1.6rem; }
-  .kli-slide { margin: 0; cursor: zoom-in; }
-  .kli-slides .kli-slide img { display: block; margin: 0; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; border: 1px solid rgba(0,0,0,.08); transition: transform .2s, box-shadow .2s; }
-  .kli-slide:hover img { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
-  .kli-slides .kli-slide figcaption { font-family: inherit; font-size: .74rem; color: #555; margin: .35rem 0 0; padding: 0; text-align: left; }
-  @media (max-width: 700px) { .kli-slides { grid-template-columns: repeat(2, 1fr); } }
-</style>
-<div class="kli-slides">
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide1.jpg')"><img src="/images/design/kli/slide1.jpg" alt="Final presentation slide: About Key Lime Interactive" loading="lazy"><figcaption>About Key Lime Interactive</figcaption></figure>
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide2.jpg')"><img src="/images/design/kli/slide2.jpg" alt="Final presentation slide: Low-fidelity variants" loading="lazy"><figcaption>Low-fidelity variants</figcaption></figure>
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide3.jpg')"><img src="/images/design/kli/slide3.jpg" alt="Final presentation slide: Mid-fidelity prototype" loading="lazy"><figcaption>Mid-fidelity prototype</figcaption></figure>
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide4.jpg')"><img src="/images/design/kli/slide4.jpg" alt="Final presentation slide: Design decision 1: make the score interpretable" loading="lazy"><figcaption>Design decision 1: make the score interpretable</figcaption></figure>
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide5.jpg')"><img src="/images/design/kli/slide5.jpg" alt="Final presentation slide: Design decision 2: explain evidence confidence" loading="lazy"><figcaption>Design decision 2: explain evidence confidence</figcaption></figure>
-  <figure class="kli-slide" onclick="openLightbox('/images/design/kli/slide6.jpg')"><img src="/images/design/kli/slide6.jpg" alt="Final presentation slide: Design decision 3: make the first action easy to start" loading="lazy"><figcaption>Design decision 3: make the first action easy to start</figcaption></figure>
 </div>
 
 <!-- Purdue Libraries RA Video Series -->
