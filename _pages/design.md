@@ -483,13 +483,13 @@ I believe great design serves learning. Whether it's a course interface, a confe
     <img src="/images/design/kli-studio-banner.jpg" alt="Designing for AI Readiness: Key Lime Interactive team, Purdue UXD Experience Studio, Fall 2026">
   </div>
   <div class="featured-project__info">
-    <div class="design-card__title" style="font-size:0.95rem;">AI Experience Readiness &middot; Key Lime Interactive &times; Purdue UXD Experience Studio</div>
+    <div class="design-card__title" style="font-size:0.95rem;">Industry-Sponsored UX Studio &middot; Key Lime Interactive &times; Purdue UXD Experience Studio</div>
     <div class="design-card__tags" style="margin-top:0.3rem;">
       <span class="design-tag design-tag--web">UX Research</span>
       <span class="design-tag" style="background:#ecfccb;color:#4d7c0f;">Responsible AI</span>
     </div>
     <div class="design-card__desc" style="margin-top:0.4rem;font-size:0.8rem;line-height:1.55;">
-      Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team designed an interactive post-assessment report that helps executives understand their organization&rsquo;s AI maturity stage, score, and next steps. The work moved from a literature review and comparative analysis through low-fidelity wireframes, comparative concept testing, and concept testing with the sponsor&rsquo;s leadership to mid-fidelity and high-fidelity prototypes.
+      Fall 2026 industry-sponsored studio with Key Lime Interactive. Our six-person team designed and tested a data-rich report experience for executive users, moving from research and concept testing through low-, mid-, and high-fidelity prototypes.
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:0.45rem 0.5rem;margin-top:0.6rem;">
     <span class="design-card__link" style="margin-top:0;" onclick="window.open('https://engineering.purdue.edu/ExStudio/teams-history/teams-fa26/','_blank')">Experience Studio Fall 2026 teams &rarr;</span>
